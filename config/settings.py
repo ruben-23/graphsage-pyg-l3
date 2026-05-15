@@ -36,7 +36,7 @@ def feature_dim(node_type: str) -> int:
 # ── GraphSAGE ────────────────────────────────────────────────────────────────
 @dataclass
 class GraphSAGEConfig:
-    hidden_channels:   int   = 64
+    hidden_channels:   int   = 32
     out_channels:      int   = 16
     num_layers:        int   = 2
     dropout:           float = 0.5
@@ -56,8 +56,8 @@ class TrainingConfig:
     weight_decay:  float = 5e-3
     val_ratio:     float = 0.15
     test_ratio:    float = 0.15
-    batch_size:    int   = 32
-    num_neighbors: List[int] = field(default_factory=lambda: [4, 3])
+    batch_size:    int   = 16
+    num_neighbors: List[int] = field(default_factory=lambda: [10, 2])
     patience:      int   = 60          # early-stopping
     seed:          int   = 42
     device:        str   = "cpu"       # "cuda" if available

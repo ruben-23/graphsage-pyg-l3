@@ -229,6 +229,7 @@ def main():
         num_layers        = gnn_cfg.num_layers,
         dropout           = gnn_cfg.dropout,
         metadata          = data.metadata(),
+        aggregator        = gnn_cfg.aggregator,
     )
     n_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
     log.info("Model parameters: %d", n_params)
@@ -255,6 +256,11 @@ def main():
     embeddings = trainer.get_embeddings(data)
     save_pickle(embeddings, EMBEDDINGS_PATH)
     log.info("Embeddings saved -> %s", EMBEDDINGS_PATH)
+
+    # Save node data for recommendation script
+    nodes_data_path = "outputs/nodes_data.pkl"
+    save_pickle(nodes, nodes_data_path)
+    log.info("Node data saved for recommendation script -> %s", nodes_data_path)
 
     # ── Step 8: Write back to Neo4j ───────────────────────────────────────────
     if loader is not None and not args.no_write_back:

@@ -161,13 +161,14 @@ def _job_text(r: dict) -> str:
     parts = []
     if _is_valid(title := r.get("title")):
         parts.append(f"Role: {title}")
+    if _is_valid(desc := r.get("description")):
+        parts.append(f"Description: {desc}")
     if _is_valid(exp := r.get("experience_level")):
         parts.append(f"Experience: {exp}")
     # Location is often noise for skill-matching, but if kept, format cleanly
     if _is_valid(loc := r.get("location")):
         parts.append(f"Location: {loc}")
-    if _is_valid(desc := r.get("description")):
-        parts.append(f"Description: {desc}")
+    
         
     return "\n".join(parts) if parts else "Job Posting"
 
@@ -185,13 +186,13 @@ def _company_text(r: dict) -> str:
 def _skill_text(r: dict) -> str:
     """Uses natural language hierarchical tagging instead of arrows."""
     name = r.get("name", "")
-    # group = r.get("group_name", "")
-    # category = r.get("category_name", "")
+    group = r.get("group_name", "")
+    category = r.get("category_name", "")
 
     parts = []
-    # if _is_valid(category): parts.append(f"Category: {category}")
-    # if _is_valid(group): parts.append(f"Sub-group: {group}")
     if _is_valid(name): parts.append(f"{name}")
+    if _is_valid(group): parts.append(f"Sub-group: {group}")
+    if _is_valid(category): parts.append(f"Category: {category}")
 
     return " | ".join(parts) if parts else "Skill Node"
 
@@ -201,9 +202,10 @@ def _occupation_text(r: dict) -> str:
     grandparent = r.get("grandparent_name", "")
 
     parts = []
-    if _is_valid(grandparent): parts.append(f"Job Family: {grandparent}")
-    if _is_valid(parent): parts.append(f"Specialization: {parent}")
     if _is_valid(name): parts.append(f"Occupation: {name}")
+    if _is_valid(parent): parts.append(f"Specialization: {parent}")
+    if _is_valid(grandparent): parts.append(f"Job Family: {grandparent}")
+    
 
     return " | ".join(parts) if parts else "Occupation Node"
 
@@ -220,21 +222,21 @@ def _course_text(r: dict) -> str:
     parts = []
     if _is_valid(title := r.get("title")):
         parts.append(f"Course: {title}")
-    if _is_valid(provider := r.get("provider")):
-        parts.append(f"Provider: {provider}")
     if _is_valid(desc := r.get("description")):
         parts.append(f"Curriculum: {desc}")
-        
+    if _is_valid(provider := r.get("provider")):
+        parts.append(f"Provider: {provider}")
+
     return "\n".join(parts) if parts else "Educational Course"
 
 def _diploma_text(r: dict) -> str:
     parts = []
     if _is_valid(title := r.get("title")):
         parts.append(f"Diploma: {title}")
-    if _is_valid(issuer := r.get("issuer")):
-        parts.append(f"Issuer: {issuer}")
     if _is_valid(desc := r.get("description")):
         parts.append(f"Details: {desc}")
+    if _is_valid(issuer := r.get("issuer")):
+        parts.append(f"Issuer: {issuer}")
         
     return "\n".join(parts) if parts else "Academic Diploma"
 

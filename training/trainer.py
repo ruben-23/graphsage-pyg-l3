@@ -89,7 +89,7 @@ def link_pred_loss(
     model: HeteroGraphSAGE,
     z_dict: Dict[str, torch.Tensor],
     pos_edge_dict: Dict,
-    num_neg_samples: int = 1,
+    num_neg_samples: int = 2,
 ) -> torch.Tensor:
     """BCE loss across all relation types with at least one positive edge."""
     total_loss = torch.tensor(0.0, requires_grad=True)

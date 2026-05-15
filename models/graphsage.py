@@ -51,6 +51,7 @@ class HeteroGraphSAGE(nn.Module):
         num_layers:       int,
         dropout:          float,
         metadata: Tuple,
+        aggregator:       str = "mean",
     ):
         super().__init__()
         _, edge_types = metadata
@@ -69,7 +70,7 @@ class HeteroGraphSAGE(nn.Module):
 
         for _ in range(num_layers):
             conv = HeteroConv(
-                {et: SAGEConv(hidden_channels, hidden_channels, aggr="mean")
+                {et: SAGEConv(hidden_channels, hidden_channels, aggr=aggregator)
                  for et in edge_types},
                 aggr="sum",
             )

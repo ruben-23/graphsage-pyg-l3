@@ -116,7 +116,7 @@ _REL_QUERIES: Dict[str, Tuple[str, str, str]] = {
         """
         MATCH (s:Student)-[r:KNOWS]->(sk:Skill {layer: 3})
         RETURN s.student_id AS src, sk.skill_id AS dst,
-               r.proficiency_level AS level, r.years_0f_experience AS years_of_experience
+               r.proficiency_level AS level, r.years_of_experience AS years_of_experience
         """,
     ),
     "REQUIRES": (
