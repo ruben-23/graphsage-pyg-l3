@@ -176,8 +176,8 @@ def _company_text(r: dict) -> str:
     parts = []
     if _is_valid(name := r.get("name")):
         parts.append(f"Company: {name}")
-    if _is_valid(industry := r.get("industry")):
-        parts.append(f"Industry: {industry}")
+    # if _is_valid(industry := r.get("industry")):
+    #     parts.append(f"Industry: {industry}")
     if _is_valid(size := r.get("size")):
         parts.append(f"Size: {size}")
         
@@ -246,7 +246,7 @@ def _diploma_text(r: dict) -> str:
 _TEXT_BUILDERS = {
     "Student":    _student_text,
     "Job":        _job_text,
-    # "Company":    _company_text,
+    "Company":    _company_text,
     "Skill":      _skill_text,
     "Occupation": _occupation_text,
     "Project":    _project_text,

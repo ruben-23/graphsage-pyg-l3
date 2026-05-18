@@ -49,25 +49,28 @@ _NODE_QUERIES: Dict[str, str] = {
                j.remote            AS remote,
                j.location          AS location
     """,
-    # "Company": """
-    #     MATCH (c:Company)
-    #     RETURN c.company_id  AS company_id,
-    #            c.name        AS name,
-    #            c.industry    AS industry,
-    #            c.location    AS location,
-    #            c.size        AS size
-    # """,
+    "Company": """
+        MATCH (c:Company)
+        RETURN c.company_id  AS company_id,
+               c.name        AS name,
+               c.industry    AS industry,
+               c.location    AS location,
+               c.size        AS size
+    """,
     # Only layer-3 skills (Specific Skill)
     "Skill": """
         MATCH (sk:Skill {layer: 3})
-        OPTIONAL MATCH (sk)-[:SUBCLASS_OF]->(sg:Skill {layer: 2})-[:SUBCLASS_OF]->(sc:Skill {layer: 1})
+        // Use aggregation to prevent duplicates from multiple taxonomy paths.
+        OPTIONAL MATCH (sk)-[:SUBCLASS_OF]->(sg:Skill {layer: 2})
+        OPTIONAL MATCH (sg)-[:SUBCLASS_OF]->(sc:Skill {layer: 1})
+        WITH sk, COLLECT(DISTINCT sg.name) AS groups, COLLECT(DISTINCT sc.name) AS categories
         RETURN sk.skill_id  AS skill_id,
                sk.name      AS name,
                sk.layer     AS layer,
                sk.type      AS type,
                sk.parent    AS parent,
-               sg.name      AS group_name,
-               sc.name      AS category_name
+               groups[0]    AS group_name,
+               categories[0] AS category_name
     """,
     # Only layer-3 occupations (Specialized Role)
     "Occupation": """
@@ -75,15 +78,17 @@ _NODE_QUERIES: Dict[str, str] = {
         // The original query with two independent OPTIONAL MATCHes could create
         // a cartesian product, duplicating rows. This chained version is safer.
         // It also changes `*` to `*1..` to require a path of at least one hop.
+        // By aggregating, we prevent duplicates from multiple taxonomy paths.
         OPTIONAL MATCH (o)-[:SUBCLASS_OF*1..]->(p:Occupation {layer: 2})
         OPTIONAL MATCH (p)-[:SUBCLASS_OF*1..]->(gp:Occupation {layer: 1})
+        WITH o, COLLECT(DISTINCT p.name) AS parents, COLLECT(DISTINCT gp.name) AS grandparents
         RETURN o.occupation_id  AS occupation_id,
                o.name           AS name,
                o.layer          AS layer,
                o.type           AS type,
                o.parent         AS parent,
-               p.name           AS parent_name,
-               gp.name          AS grandparent_name
+               parents[0]       AS parent_name,
+               grandparents[0]  AS grandparent_name
     """,
     "Project": """
         MATCH (p:Project)
@@ -127,13 +132,13 @@ _REL_QUERIES: Dict[str, Tuple[str, str, str]] = {
                r.min_proficiency AS level, r.importance AS importance
         """,
     ),
-    # "POSTS": (
-    #     "Company", "Job",
-    #     """
-    #     MATCH (c:Company)-[:POSTS]->(j:Job)
-    #     RETURN c.company_id AS src, j.job_id AS dst
-    #     """,
-    # ),
+    "POSTS": (
+        "Company", "Job",
+        """
+        MATCH (c:Company)-[:POSTS]->(j:Job)
+        RETURN c.company_id AS src, j.job_id AS dst
+        """,
+    ),
     "CREATED": (
         "Student", "Project",
         """

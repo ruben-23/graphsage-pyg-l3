@@ -20,7 +20,7 @@ EMBEDDING_DIM     = 768          # Output dimension for the embedding model.
 STRUCTURED_DIM: dict[str, int] = {
     "Student":   3,   # graduation_year, current_year_of_study (normalised), degree_level_enc
     "Job":       4,   # salary (norm), remote, experience_level_enc, job_type_enc
-    # "Company":   1,   # size_enc
+    "Company":   1,   # size_enc
     "Skill":     2,   # layer_norm, type_enc
     "Occupation":2,   # layer_norm, type_enc
     "Project":   0,
