@@ -85,14 +85,142 @@ def split_edges(
 
 # ── loss helper ───────────────────────────────────────────────────────────────
 
+# def link_pred_loss(
+#     model: HeteroGraphSAGE,
+#     z_dict: Dict[str, torch.Tensor],
+#     pos_edge_dict: Dict,
+#     num_neg_samples: int = 2,
+# ) -> torch.Tensor:
+#     """BCE loss across all relation types with at least one positive edge."""
+#     total_loss = torch.tensor(0.0, requires_grad=True)
+#     count = 0
+
+#     for triple, pos_ei in pos_edge_dict.items():
+#         src_type, _, dst_type = triple
+#         if src_type not in z_dict or dst_type not in z_dict:
+#             continue
+
+#         z_src = z_dict[src_type]
+#         z_dst = z_dict[dst_type]
+
+#         n_src = z_src.size(0)
+#         n_dst = z_dst.size(0)
+
+#         # Positive scores
+#         s_idx = pos_ei[0]
+#         d_idx = pos_ei[1]
+#         if s_idx.max() >= n_src or d_idx.max() >= n_dst:
+#             continue
+
+#         pos_score = model.decode(z_src[s_idx], z_dst[d_idx])
+
+#         # Negative samples
+#         num_neg = pos_ei.size(1) * num_neg_samples
+#         neg_s = torch.randint(0, n_src, (num_neg,), device=pos_ei.device)
+#         neg_d = torch.randint(0, n_dst, (num_neg,), device=pos_ei.device)
+#         neg_score = model.decode(z_src[neg_s], z_dst[neg_d])
+
+#         labels = torch.cat([
+#             torch.ones(pos_score.size(0)),
+#             torch.zeros(neg_score.size(0)),
+#         ]).to(pos_ei.device)
+#         scores = torch.cat([pos_score, neg_score])
+
+#         loss = F.binary_cross_entropy_with_logits(scores, labels)
+#         total_loss = total_loss + loss
+#         count += 1
+
+#     return total_loss / max(count, 1)
+# ------------------------------------
+# def link_pred_loss(
+#     model,
+#     z_dict: Dict[str, torch.Tensor],
+#     pos_edge_dict: Dict,
+#     num_neg_samples: int = 3,  # Increased from 2 to cast a wider net
+#     margin: float = 0.5,       # The "No-Fly Zone" distance!
+# ) -> torch.Tensor:
+#     """
+#     Computes a Margin Ranking Loss using Hard Negative Mining.
+#     Forces the model to maintain a strict geometric distance (margin) 
+#     between true edges and the hardest false edges.
+#     """
+#     # Initialize total_loss on the correct device dynamically
+#     device = next(iter(pos_edge_dict.values())).device
+#     total_loss = torch.tensor(0.0, requires_grad=True, device=device)
+#     count = 0
+
+#     for triple, pos_ei in pos_edge_dict.items():
+#         src_type, _, dst_type = triple
+#         if src_type not in z_dict or dst_type not in z_dict:
+#             continue
+
+#         z_src = z_dict[src_type]
+#         z_dst = z_dict[dst_type]
+
+#         n_src = z_src.size(0)
+#         n_dst = z_dst.size(0)
+
+#         s_idx = pos_ei[0]
+#         d_idx = pos_ei[1]
+        
+#         if s_idx.max() >= n_src or d_idx.max() >= n_dst:
+#             continue
+
+#         # ---------------------------------------------------------
+#         # 1. Score the Positive Edges
+#         # Shape: [Num_Edges]
+#         # ---------------------------------------------------------
+#         pos_score = model.decode(z_src[s_idx], z_dst[d_idx])
+#         num_edges = pos_score.size(0)
+
+#         # ---------------------------------------------------------
+#         # 2. Hard Negative Mining
+#         # Instead of just taking 1 random negative, we sample K negatives
+#         # for EACH positive edge, score all of them, and only punish 
+#         # the model for the HARDEST one (the one it scored the highest).
+#         # ---------------------------------------------------------
+#         # Shape: [Num_Edges, K]
+#         neg_d_idx = torch.randint(0, n_dst, (num_edges, num_neg_samples), device=device)
+        
+#         # We need to reshape our source nodes to match the negative matrix
+#         # s_idx_expanded shape: [Num_Edges, K]
+#         s_idx_expanded = s_idx.unsqueeze(1).expand(-1, num_neg_samples)
+        
+#         # Flatten to score them all at once through the decoder
+#         neg_score_flat = model.decode(z_src[s_idx_expanded.flatten()], z_dst[neg_d_idx.flatten()])
+        
+#         # Reshape back to [Num_Edges, K] and find the max score per row
+#         neg_score_matrix = neg_score_flat.view(num_edges, num_neg_samples)
+        
+#         # This is the secret sauce: grabbing the negative the model was most confused by
+#         hard_neg_score = neg_score_matrix.max(dim=1).values 
+
+#         # ---------------------------------------------------------
+#         # 3. Margin Ranking Loss
+#         # Formula: max(0, margin - pos_score + hard_neg_score)
+#         # ---------------------------------------------------------
+#         # We want pos_score to be strictly greater than hard_neg_score by at least `margin`
+#         target = torch.ones_like(pos_score)
+#         loss = F.margin_ranking_loss(pos_score, hard_neg_score, target, margin=margin)
+        
+#         total_loss = total_loss + loss
+#         count += 1
+
+#     return total_loss / max(count, 1)
+
 def link_pred_loss(
-    model: HeteroGraphSAGE,
+    model,
     z_dict: Dict[str, torch.Tensor],
     pos_edge_dict: Dict,
-    num_neg_samples: int = 2,
+    num_neg_samples: int = 10,
+    margin: float = 0.8,
+    hard_mining_ratio: float = 0.7,  # NEW: 0.0 = Pure Random, 1.0 = Pure Hard
 ) -> torch.Tensor:
-    """BCE loss across all relation types with at least one positive edge."""
-    total_loss = torch.tensor(0.0, requires_grad=True)
+    """
+    Computes a Margin Ranking Loss using a blend of Random and Hard Negative Mining.
+    """
+    device = next(iter(pos_edge_dict.values())).device
+    total_loss = torch.tensor(0.0, requires_grad=True, device=device)
     count = 0
 
     for triple, pos_ei in pos_edge_dict.items():
@@ -102,31 +230,36 @@ def link_pred_loss(
 
         z_src = z_dict[src_type]
         z_dst = z_dict[dst_type]
-
-        n_src = z_src.size(0)
-        n_dst = z_dst.size(0)
-
-        # Positive scores
-        s_idx = pos_ei[0]
-        d_idx = pos_ei[1]
+        n_src, n_dst = z_src.size(0), z_dst.size(0)
+        s_idx, d_idx = pos_ei[0], pos_ei[1]
+        
         if s_idx.max() >= n_src or d_idx.max() >= n_dst:
             continue
 
+        # 1. Score the Positive Edges
         pos_score = model.decode(z_src[s_idx], z_dst[d_idx])
+        num_edges = pos_score.size(0)
 
-        # Negative samples
-        num_neg = pos_ei.size(1) * num_neg_samples
-        neg_s = torch.randint(0, n_src, (num_neg,), device=pos_ei.device)
-        neg_d = torch.randint(0, n_dst, (num_neg,), device=pos_ei.device)
-        neg_score = model.decode(z_src[neg_s], z_dst[neg_d])
+        # 2. Sample K Negatives
+        neg_d_idx = torch.randint(0, n_dst, (num_edges, num_neg_samples), device=device)
+        s_idx_expanded = s_idx.unsqueeze(1).expand(-1, num_neg_samples)
+        
+        neg_score_flat = model.decode(z_src[s_idx_expanded.flatten()], z_dst[neg_d_idx.flatten()])
+        neg_score_matrix = neg_score_flat.view(num_edges, num_neg_samples)
+        
+        # 3. Extract Both Hard and Random Signals
+        hard_neg_score = neg_score_matrix.max(dim=1).values 
+        random_neg_score = neg_score_matrix.mean(dim=1) # The expected value of random negatives
 
-        labels = torch.cat([
-            torch.ones(pos_score.size(0)),
-            torch.zeros(neg_score.size(0)),
-        ]).to(pos_ei.device)
-        scores = torch.cat([pos_score, neg_score])
-
-        loss = F.binary_cross_entropy_with_logits(scores, labels)
+        # 4. Compute Blended Margin Ranking Loss
+        target = torch.ones_like(pos_score)
+        
+        loss_hard = F.margin_ranking_loss(pos_score, hard_neg_score, target, margin=margin)
+        loss_random = F.margin_ranking_loss(pos_score, random_neg_score, target, margin=margin)
+        
+        # Interpolate between the two objectives
+        loss = (hard_mining_ratio * loss_hard) + ((1.0 - hard_mining_ratio) * loss_random)
+        
         total_loss = total_loss + loss
         count += 1
 

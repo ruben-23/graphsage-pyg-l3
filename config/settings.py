@@ -3,7 +3,7 @@ Central configuration for the GraphSAGE training pipeline.
 """
 
 from dataclasses import dataclass, field
-from typing import List, Optional
+from typing import Dict, List, Optional, Tuple, Union
 
 
 # ── Neo4j ────────────────────────────────────────────────────────────────────
@@ -14,7 +14,7 @@ NEO4J_PASSWORD = "Test1234"
 # ── Ollama ───────────────────────────────────────────────────────────────────
 OLLAMA_BASE_URL   = "http://localhost:11434"
 OLLAMA_MODEL      = "qwen3-embedding:8b"
-EMBEDDING_DIM     = 768          # Output dimension for the embedding model.
+EMBEDDING_DIM     = 128          # Output dimension for the embedding model.
 
 # ── Feature dimensions ───────────────────────────────────────────────────────
 STRUCTURED_DIM: dict[str, int] = {
@@ -36,11 +36,11 @@ def feature_dim(node_type: str) -> int:
 # ── GraphSAGE ────────────────────────────────────────────────────────────────
 @dataclass
 class GraphSAGEConfig:
-    hidden_channels:   int   = 32
-    out_channels:      int   = 16
-    num_layers:        int   = 2
+    hidden_channels:   int   = 128
+    out_channels:      int   = 64
+    num_layers:        int   = 1
     dropout:           float = 0.5
-    aggregator:        str   = "mean"       # mean | lstm | max
+    aggregator:        str   = "max"       # mean | lstm | max
     # Which node types to produce embeddings for
     target_node_types: List[str] = field(default_factory=lambda: [
         "Student", "Job", "Skill", "Occupation", "Company",
@@ -53,11 +53,52 @@ class GraphSAGEConfig:
 class TrainingConfig:
     epochs:        int   = 200
     lr:            float = 1e-3
-    weight_decay:  float = 5e-3
+    weight_decay:  float = 1e-3  
     val_ratio:     float = 0.15
     test_ratio:    float = 0.15
-    batch_size:    int   = 16
-    num_neighbors: List[int] = field(default_factory=lambda: [10, 2])
+    batch_size:    int   = 512
+    num_neighbors: List[int] = field(default_factory=lambda: [5, 3])
+
+    # ── UPDATED: Asymmetric Neighborhood Sampling ──
+    # num_neighbors: Union[List[int], Dict[Tuple[str, str, str], List[int]]] = field(
+    #     default_factory=lambda: {
+    #     # 1. MEGA-HUBS (Power-law distributed)
+    #     # Throttled to prevent "Python" or "Excel" from exploding the computation graph
+    #     ("Skill", "rev_KNOWS", "Student"): [5, 3],
+    #     ("Skill", "rev_REQUIRES", "Job"): [5, 3],
+    #     ("Skill", "rev_BUILT_WITH", "Project"): [5, 3],
+    #     ("Skill", "rev_COVERS", "Course"): [5, 3],
+    #     ("Skill", "rev_CERTIFIES", "Diploma"): [5, 3],
+
+    #     # 2. DENSE FORWARD EDGES
+    #     # Jobs require many skills (avg ~22). We want to capture a good chunk of them.
+    #     ("Job", "REQUIRES", "Skill"): [15, 10],
+    #     # Students know moderate amounts of skills (avg ~6.6)
+    #     ("Student", "KNOWS", "Skill"): [10, 5],
+
+    #     # 3. SPARSE / EXACT RELATIONS (Take all)
+    #     # These relations average 1-3 edges. We use -1 to pull ALL neighbors.
+    #     # (If your framework doesn't support -1, use [10, 10] to safely grab everything).
+    #     ("Company", "POSTS", "Job"): [20, 10],
+    #     ("Job", "rev_POSTS", "Company"): [20, 10], # A job belongs to 1 company
+        
+    #     ("Student", "CREATED", "Project"): [-1, -1],
+    #     ("Project", "rev_CREATED", "Student"): [-1, -1], # A project usually has 1-2 creators
+        
+    #     ("Student", "COMPLETED", "Course"): [-1, -1],
+    #     ("Course", "rev_COMPLETED", "Student"): [-1, -1],
+        
+    #     ("Student", "EARNED", "Diploma"): [-1, -1],
+    #     ("Diploma", "rev_EARNED", "Student"): [-1, -1],
+        
+    #     ("Project", "BUILT_WITH", "Skill"): [5, 5], # Avg ~3.6
+    #     ("Course", "COVERS", "Skill"): [5, 5],      # Avg ~2.1
+    #     ("Diploma", "CERTIFIES", "Skill"): [5, 5],  # Avg ~2.0
+    # }
+    # )
+
+
+
     patience:      int   = 60          # early-stopping
     seed:          int   = 42
     device:        str   = "cpu"       # "cuda" if available

@@ -17,8 +17,9 @@ class NodeEncoder(nn.Module):
         super().__init__()
         self.projections = nn.ModuleDict({
             ntype: nn.Sequential(
-                nn.Linear(in_c, hidden_channels, bias=True),
+                nn.Linear(in_c, hidden_channels, bias=False),
                 nn.LayerNorm(hidden_channels),
+                nn.ReLU(),
             )
             for ntype, in_c in in_channels_dict.items()
             if in_c > 0
@@ -90,36 +91,38 @@ class HeteroGraphSAGE(nn.Module):
         x_dict: Dict[str, torch.Tensor],
         edge_index_dict: Dict,
     ) -> Dict[str, torch.Tensor]:
-        h = self.encoder(x_dict)
+        # 1. Initial projection to hidden dimension
+        h_dict = self.encoder(x_dict)
 
-        for i, layer in enumerate(self.layers):
-            h_new = layer(h, edge_index_dict)
-            norm_dict = self.norms[i]
+        # 2. Message passing layers with residual connections
+        for i, (layer, norm_dict) in enumerate(zip(self.layers, self.norms)):
+            # Store previous embeddings for the residual connection
+            h_prev = h_dict
 
-            for ntype in h:
-                if ntype not in h_new or h_new[ntype] is None:
-                    h_new[ntype] = h[ntype]  # keep previous if no messages
+            # Get message-passed embeddings
+            h_res = layer(h_prev, edge_index_dict)
 
-            for ntype in h_new:
-                if ntype in norm_dict:
-                    h_new[ntype] = norm_dict[ntype](h_new[ntype])
-                h_new[ntype] = F.relu(h_new[ntype])
-                h_new[ntype] = F.dropout(
-                    h_new[ntype], p=self.dropout, training=self.training
-                )
-            h = h_new
+            # Apply residual, normalization, and activation
+            h_dict = {}
+            for ntype in h_prev.keys():
+                # Add residual connection (if messages were passed for this type)
+                node_h = h_prev[ntype] + h_res.get(ntype, 0)
+                # Apply normalization, activation, and dropout
+                node_h = norm_dict[ntype](node_h)
+                node_h = F.relu(node_h)
+                node_h = F.dropout(node_h, p=self.dropout, training=self.training)
+                h_dict[ntype] = node_h
 
-        # Project to out_channels and L2-normalise
-        out = {}
-        for ntype, h_n in h.items():
-            if ntype in self.head:
-                out[ntype] = F.normalize(self.head[ntype](h_n), p=2, dim=-1)
-            else:
-                out[ntype] = F.normalize(h_n, p=2, dim=-1)
-        return out
+        # 3. Final projection to output dimension and L2-normalization
+        return {
+            ntype: F.normalize(self.head[ntype](h_n), p=2, dim=-1)
+            for ntype, h_n in h_dict.items()
+        }
 
     def decode(self, z_src: torch.Tensor, z_dst: torch.Tensor) -> torch.Tensor:
         return (z_src * z_dst).sum(dim=-1)
+        # Dim=-1 computes the cosine similarity feature-wise between the two node matrices
+        # return torch.nn.functional.cosine_similarity(z_src, z_dst, dim=-1)
     
 
 

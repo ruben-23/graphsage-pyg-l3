@@ -35,7 +35,8 @@ _NODE_QUERIES: Dict[str, str] = {
                s.major               AS major,
                s.graduation_year     AS graduation_year,
                s.current_year_of_study AS current_year_of_study,
-               s.degree_level        AS degree_level
+               s.degree_level        AS degree_level,
+               s.about_me            AS about_me
     """,
     "Job": """
         MATCH (j:Job)

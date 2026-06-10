@@ -150,10 +150,13 @@ def _student_text(r: dict) -> str:
     parts = []
     if _is_valid(name := r.get("name")):
         parts.append(f"Student: {name}")
+    if _is_valid(about_me := r.get("about_me")):
+        parts.append(f"About me: {about_me}")
     if _is_valid(major := r.get("major")):
         parts.append(f"Major: {major}")
-    if _is_valid(degree := r.get("degree_level")):
-        parts.append(f"Degree Level: {degree}")
+    # if _is_valid(degree := r.get("degree_level")):
+    #     parts.append(f"Degree Level: {degree}")
+
     
     return "\n".join(parts) if parts else "Student Profile"
 
@@ -166,8 +169,8 @@ def _job_text(r: dict) -> str:
     if _is_valid(exp := r.get("experience_level")):
         parts.append(f"Experience: {exp}")
     # Location is often noise for skill-matching, but if kept, format cleanly
-    if _is_valid(loc := r.get("location")):
-        parts.append(f"Location: {loc}")
+    # if _is_valid(loc := r.get("location")):
+    #     parts.append(f"Location: {loc}")
     
         
     return "\n".join(parts) if parts else "Job Posting"
@@ -190,9 +193,9 @@ def _skill_text(r: dict) -> str:
     category = r.get("category_name", "")
 
     parts = []
-    if _is_valid(name): parts.append(f"{name}")
+    if _is_valid(name): parts.append(f"Skill: {name}")
     if _is_valid(group): parts.append(f"Sub-group: {group}")
-    if _is_valid(category): parts.append(f"Category: {category}")
+    # if _is_valid(category): parts.append(f"Category: {category}")
 
     return " | ".join(parts) if parts else "Skill Node"
 

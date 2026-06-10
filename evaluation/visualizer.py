@@ -334,6 +334,69 @@ def plot_node_counts(
     log.info("Saved -> %s", path)
 
 
+# ── 10: Type-to-type similarity heatmap ──────────────────────────────────────
+
+def plot_type_similarity_heatmap(
+    embeddings: Dict[str, torch.Tensor],
+    save_dir: str = "outputs/plots",
+) -> None:
+    """
+    Calculates and plots the average cosine similarity between embeddings of
+    different node types as a heatmap.
+    """
+    import matplotlib.pyplot as plt
+    import torch.nn.functional as F
+
+    _ensure_dir(save_dir)
+
+    # Normalize all embeddings and filter out empty ones
+    norm_embeddings = {
+        ntype: F.normalize(emb, p=2, dim=-1)
+        for ntype, emb in embeddings.items()
+        if emb.numel() > 0 and emb.size(0) > 0
+    }
+
+    node_types = sorted(norm_embeddings.keys())
+    num_types = len(node_types)
+    if num_types < 2:
+        log.info("Skipping similarity heatmap: not enough node types with embeddings.")
+        return
+
+    sim_matrix = np.zeros((num_types, num_types))
+
+    for i, ntype1 in enumerate(node_types):
+        for j, ntype2 in enumerate(node_types):
+            emb1 = norm_embeddings[ntype1]
+            emb2 = norm_embeddings[ntype2]
+            avg_sim = torch.mean(emb1 @ emb2.T).item()
+            sim_matrix[i, j] = avg_sim
+
+    fig, ax = plt.subplots(figsize=(10, 8))
+    im = ax.imshow(sim_matrix, cmap="plasma")
+
+    cbar = ax.figure.colorbar(im, ax=ax)
+    cbar.ax.set_ylabel("Average Cosine Similarity", rotation=-90, va="bottom")
+
+    ax.set_xticks(np.arange(num_types))
+    ax.set_yticks(np.arange(num_types))
+    ax.set_xticklabels(node_types)
+    ax.set_yticklabels(node_types)
+    plt.setp(ax.get_xticklabels(), rotation=45, ha="right", rotation_mode="anchor")
+
+    threshold = sim_matrix.min() + (sim_matrix.max() - sim_matrix.min()) * 0.6
+    for i in range(num_types):
+        for j in range(num_types):
+            text_color = "k" if sim_matrix[i, j] > threshold else "w"
+            ax.text(j, i, f"{sim_matrix[i, j]:.2f}", ha="center", va="center", color=text_color)
+
+    ax.set_title("Average Cosine Similarity Between Node Types", fontsize=14)
+    fig.tight_layout()
+    path = os.path.join(save_dir, "type_similarity_heatmap.png")
+    plt.savefig(path, dpi=150, bbox_inches="tight")
+    plt.close()
+    log.info("Saved -> %s", path)
+
+
 # ── master runner ─────────────────────────────────────────────────────────────
 
 def run_all_plots(
@@ -353,4 +416,5 @@ def run_all_plots(
     plot_edge_counts(edges,            save_dir)
     plot_feature_dims(feature_tensors, save_dir)
     plot_node_counts(nodes,            save_dir)
+    plot_type_similarity_heatmap(embeddings, save_dir)
     log.info("All plots saved to %s/", save_dir)

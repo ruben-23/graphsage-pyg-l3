@@ -159,7 +159,7 @@ def make_synthetic_data():
         "BUILT_WITH": sample_edges("Project", "Skill", 25),
         "COMPLETED":  sample_edges("Student", "Course",15),
         "EARNED":     sample_edges("Student", "Diploma",10),
-        # "COVERS":     sample_edges("Course",  "Skill",  12),
+        "COVERS":     sample_edges("Course",  "Skill",  12),
         "CERTIFIES":  sample_edges("Diploma", "Skill",   8),
     }
 
