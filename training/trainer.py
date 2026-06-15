@@ -32,6 +32,52 @@ from config.settings import GraphSAGEConfig, TrainingConfig, CHECKPOINT_PATH
 log = logging.getLogger(__name__)
 
 
+def create_proxy_edges(
+    data: HeteroData,
+    src_type: str,
+    via_type: str,
+    dst_type: str,
+    src_rel: tuple,
+    dst_rel: tuple,
+    threshold: int = 3,
+) -> dict:
+    """
+    Creates proxy edges between src_type and dst_type based on shared neighbors
+    of via_type, using sparse matrix multiplication.
+    e.g., (Student)-[KNOWS]->(Skill)<-[REQUIRES]-(Job)
+    """
+    log.info(
+        "Creating proxy edges: (%s) -> (%s) -> (%s)",
+        src_type, via_type, dst_type
+    )
+
+    if src_rel not in data.edge_types or dst_rel not in data.edge_types:
+        log.warning("Source or destination relation for proxy edges not in graph. Skipping.")
+        return {}
+
+    num_src, num_via, num_dst = data[src_type].num_nodes, data[via_type].num_nodes, data[dst_type].num_nodes
+    src_via_ei = data[src_rel].edge_index
+    dst_via_ei = data[dst_rel].edge_index
+
+    adj_src_via = torch.sparse_coo_tensor(
+        indices=src_via_ei, values=torch.ones(src_via_ei.size(1)), size=(num_src, num_via)
+    ).coalesce()
+    adj_dst_via = torch.sparse_coo_tensor(
+        indices=dst_via_ei, values=torch.ones(dst_via_ei.size(1)), size=(num_dst, num_via)
+    ).coalesce()
+
+    overlap_matrix = torch.sparse.mm(adj_src_via, adj_dst_via.T).coalesce()
+    mask = overlap_matrix.values() >= threshold
+    proxy_edge_index = overlap_matrix.indices()[:, mask]
+
+    proxy_triple = (src_type, f"PROXY_{src_rel[1]}_{dst_rel[1]}", dst_type)
+    log.info(
+        "Found %d proxy edges for %s with overlap >= %d",
+        proxy_edge_index.size(1), proxy_triple, threshold
+    )
+    return {proxy_triple: proxy_edge_index} if proxy_edge_index.size(1) > 0 else {}
+
+
 # ── edge split helper ─────────────────────────────────────────────────────────
 
 def split_edges(
@@ -208,59 +254,45 @@ def split_edges(
 
 #     return total_loss / max(count, 1)
 
-def link_pred_loss(
+def bpr_loss(
     model,
     z_dict: Dict[str, torch.Tensor],
-    pos_edge_dict: Dict,
-    num_neg_samples: int = 10,
-    margin: float = 0.8,
-    hard_mining_ratio: float = 0.7,  # NEW: 0.0 = Pure Random, 1.0 = Pure Hard
+    proxy_pos_edges: Dict[Tuple[str, str, str], torch.Tensor],
 ) -> torch.Tensor:
     """
-    Computes a Margin Ranking Loss using a blend of Random and Hard Negative Mining.
+    Computes the Bayesian Personalized Ranking (BPR) loss for proxy edges.
+    For each (source, positive_dest) pair, it samples a negative destination
+    and pushes the positive pair's score higher than the negative's.
     """
-    device = next(iter(pos_edge_dict.values())).device
-    total_loss = torch.tensor(0.0, requires_grad=True, device=device)
+    total_loss = torch.tensor(0.0, device=next(iter(z_dict.values())).device)
     count = 0
 
-    for triple, pos_ei in pos_edge_dict.items():
+    for triple, pos_edge_index in proxy_pos_edges.items():
         src_type, _, dst_type = triple
         if src_type not in z_dict or dst_type not in z_dict:
             continue
 
         z_src = z_dict[src_type]
         z_dst = z_dict[dst_type]
-        n_src, n_dst = z_src.size(0), z_dst.size(0)
-        s_idx, d_idx = pos_ei[0], pos_ei[1]
-        
-        if s_idx.max() >= n_src or d_idx.max() >= n_dst:
+        num_dst_nodes = z_dst.size(0)
+
+        if num_dst_nodes == 0:
             continue
 
-        # 1. Score the Positive Edges
-        pos_score = model.decode(z_src[s_idx], z_dst[d_idx])
-        num_edges = pos_score.size(0)
+        src_indices = pos_edge_index[0]
+        pos_dst_indices = pos_edge_index[1]
 
-        # 2. Sample K Negatives
-        neg_d_idx = torch.randint(0, n_dst, (num_edges, num_neg_samples), device=device)
-        s_idx_expanded = s_idx.unsqueeze(1).expand(-1, num_neg_samples)
-        
-        neg_score_flat = model.decode(z_src[s_idx_expanded.flatten()], z_dst[neg_d_idx.flatten()])
-        neg_score_matrix = neg_score_flat.view(num_edges, num_neg_samples)
-        
-        # 3. Extract Both Hard and Random Signals
-        hard_neg_score = neg_score_matrix.max(dim=1).values 
-        random_neg_score = neg_score_matrix.mean(dim=1) # The expected value of random negatives
+        num_pos_edges = pos_edge_index.size(1)
+        neg_dst_indices = torch.randint(
+            0, num_dst_nodes, (num_pos_edges,), device=z_dst.device
+        )
 
-        # 4. Compute Blended Margin Ranking Loss
-        target = torch.ones_like(pos_score)
-        
-        loss_hard = F.margin_ranking_loss(pos_score, hard_neg_score, target, margin=margin)
-        loss_random = F.margin_ranking_loss(pos_score, random_neg_score, target, margin=margin)
-        
-        # Interpolate between the two objectives
-        loss = (hard_mining_ratio * loss_hard) + ((1.0 - hard_mining_ratio) * loss_random)
-        
-        total_loss = total_loss + loss
+        pos_scores = model.decode(z_src[src_indices], z_dst[pos_dst_indices])
+        neg_scores = model.decode(z_src[src_indices], z_dst[neg_dst_indices])
+
+        loss = F.logsigmoid(pos_scores - neg_scores).neg().mean()
+
+        total_loss += loss
         count += 1
 
     return total_loss / max(count, 1)
@@ -354,6 +386,47 @@ class Trainer:
         val_pos_d  = {k: v.to(self.device) for k, v in val_pos.items()}
         test_pos_d = {k: v.to(self.device) for k, v in test_pos.items()}
 
+        # Create proxy edges for BPR loss based on skill overlap
+        proxy_pos_edges = create_proxy_edges(
+            data=train_data,
+            src_type="Student",
+            via_type="Skill",
+            dst_type="Job",
+            src_rel=("Student", "KNOWS", "Skill"),
+            dst_rel=("Job", "REQUIRES", "Skill"),
+            threshold=3,  # Students and Jobs must share at least 3 skills
+        )
+        proxy_pos_edges = {k: v.to(self.device) for k, v in proxy_pos_edges.items()}
+
+        # Split proxy edges for aligned validation
+        proxy_train_edges = {}
+        proxy_val_edges = {}
+        proxy_test_edges = {}
+        if proxy_pos_edges:
+            # We only expect one type of proxy edge, but this handles multiple
+            for triple, edge_index in proxy_pos_edges.items():
+                n = edge_index.size(1)
+                if n == 0: continue
+                perm = torch.randperm(n, device=edge_index.device)
+                
+                n_test = int(self.cfg.test_ratio * n)
+                n_val = int(self.cfg.val_ratio * n)
+
+                test_idx = perm[:n_test]
+                val_idx = perm[n_test : n_test + n_val]
+                train_idx = perm[n_test + n_val :]
+
+                proxy_train_edges[triple] = edge_index[:, train_idx]
+                proxy_val_edges[triple] = edge_index[:, val_idx]
+                proxy_test_edges[triple] = edge_index[:, test_idx]
+                log.info(
+                    "Split proxy edges for %s: %d train, %d val, %d test",
+                    triple, train_idx.size(0), val_idx.size(0), test_idx.size(0)
+                )
+
+        if not proxy_train_edges:
+            log.error("No proxy edges to train on after splitting. BPR training cannot proceed. Check data and threshold.")
+
         log.info("Starting training for %d epochs", self.cfg.epochs)
 
         for epoch in range(1, self.cfg.epochs + 1):
@@ -362,20 +435,19 @@ class Trainer:
             self.optimizer.zero_grad()
             z_dict = self.model(train_data.x_dict, train_data.edge_index_dict)
 
-            # Build pos-edge dict from training data
-            train_pos = {
-                triple: store.edge_index
-                for triple, store in train_data.edge_items()
-                if not triple[1].startswith("rev_") and store.edge_index.size(1) > 0
-            }
-            loss = link_pred_loss(self.model, z_dict, train_pos)
-            loss.backward()
-            torch.nn.utils.clip_grad_norm_(self.model.parameters(), 1.0)
-            self.optimizer.step()
+            # The training objective is now BPR loss on the *training split* of proxy edges
+            if proxy_train_edges:
+                loss = bpr_loss(self.model, z_dict, proxy_train_edges)
+                loss.backward()
+                torch.nn.utils.clip_grad_norm_(self.model.parameters(), 1.0)
+                self.optimizer.step()
+            else:
+                loss = torch.tensor(0.0)
 
             # ── val step ──
-            val_auc  = evaluate_auc(self.model, train_data, val_pos_d, self.device)
-            val_loss = self._val_loss(train_data, val_pos_d)
+            # The validation metric is now AUC on the held-out PROXY edges
+            val_auc  = evaluate_auc(self.model, train_data, proxy_val_edges, self.device)
+            val_loss = self._val_loss(train_data, proxy_val_edges)
 
             self.train_losses.append(float(loss.detach()))
             self.val_aucs.append(val_auc)
@@ -403,8 +475,9 @@ class Trainer:
         # ── final eval on best model ──
         if best_state is not None:
             self.model.load_state_dict(best_state)
-        test_auc = evaluate_auc(self.model, train_data, test_pos_d, self.device)
-        log.info("Test AUC: %.4f", test_auc)
+        # Final evaluation is on the held-out PROXY edges
+        test_auc = evaluate_auc(self.model, train_data, proxy_test_edges, self.device)
+        log.info("Final Test AUC on PROXY edges: %.4f", test_auc)
 
         return {
             "train_losses": self.train_losses,
@@ -419,7 +492,32 @@ class Trainer:
     def _val_loss(self, data: HeteroData, val_pos: Dict) -> float:
         self.model.eval()
         z = self.model(data.x_dict, data.edge_index_dict)
-        return float(link_pred_loss(self.model, z, val_pos))
+        # Since the training loss is BPR, we use a standard BCE loss for
+        # validation on the held-out *real* edges for consistency with AUC.
+        total_loss = 0.0
+        count = 0
+        for triple, pos_ei in val_pos.items():
+            src_type, _, dst_type = triple
+            if src_type not in z or dst_type not in z:
+                continue
+
+            z_src, z_dst = z[src_type], z[dst_type]
+            n_src, n_dst = z_src.size(0), z_dst.size(0)
+            s_idx, d_idx = pos_ei[0], pos_ei[1]
+            if s_idx.max() >= n_src or d_idx.max() >= n_dst:
+                continue
+
+            pos_score = self.model.decode(z_src[s_idx], z_dst[d_idx])
+            neg_s = torch.randint(0, n_src, (len(s_idx),), device=pos_ei.device)
+            neg_d = torch.randint(0, n_dst, (len(s_idx),), device=pos_ei.device)
+            neg_score = self.model.decode(z_src[neg_s], z_dst[neg_d])
+
+            scores = torch.cat([pos_score, neg_score])
+            labels = torch.cat([torch.ones_like(pos_score), torch.zeros_like(neg_score)])
+            loss = F.binary_cross_entropy_with_logits(scores, labels)
+            total_loss += loss.item()
+            count += 1
+        return total_loss / max(count, 1)
 
     @torch.no_grad()
     def get_embeddings(
