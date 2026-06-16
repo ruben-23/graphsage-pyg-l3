@@ -371,9 +371,7 @@ class Trainer:
 
     def train(
         self,
-        train_data:  HeteroData,
-        val_pos:     Dict,
-        test_pos:    Dict,
+        data:  HeteroData,
     ) -> Dict[str, Any]:
         """Full training loop. Returns result dict."""
         os.makedirs("outputs", exist_ok=True)
@@ -382,13 +380,11 @@ class Trainer:
         best_state     = None
 
         # Move all data to device
-        train_data = train_data.to(self.device)
-        val_pos_d  = {k: v.to(self.device) for k, v in val_pos.items()}
-        test_pos_d = {k: v.to(self.device) for k, v in test_pos.items()}
+        data = data.to(self.device)
 
         # Create proxy edges for BPR loss based on skill overlap
         proxy_pos_edges = create_proxy_edges(
-            data=train_data,
+            data=data,
             src_type="Student",
             via_type="Skill",
             dst_type="Job",
@@ -433,7 +429,7 @@ class Trainer:
             # ── train step ──
             self.model.train()
             self.optimizer.zero_grad()
-            z_dict = self.model(train_data.x_dict, train_data.edge_index_dict)
+            z_dict = self.model(data.x_dict, data.edge_index_dict)
 
             # The training objective is now BPR loss on the *training split* of proxy edges
             if proxy_train_edges:
@@ -446,8 +442,8 @@ class Trainer:
 
             # ── val step ──
             # The validation metric is now AUC on the held-out PROXY edges
-            val_auc  = evaluate_auc(self.model, train_data, proxy_val_edges, self.device)
-            val_loss = self._val_loss(train_data, proxy_val_edges)
+            val_auc  = evaluate_auc(self.model, data, proxy_val_edges, self.device)
+            val_loss = self._val_loss(data, proxy_val_edges)
 
             self.train_losses.append(float(loss.detach()))
             self.val_aucs.append(val_auc)
@@ -476,7 +472,7 @@ class Trainer:
         if best_state is not None:
             self.model.load_state_dict(best_state)
         # Final evaluation is on the held-out PROXY edges
-        test_auc = evaluate_auc(self.model, train_data, proxy_test_edges, self.device)
+        test_auc = evaluate_auc(self.model, data, proxy_test_edges, self.device)
         log.info("Final Test AUC on PROXY edges: %.4f", test_auc)
 
         return {

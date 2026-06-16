@@ -40,7 +40,7 @@ class GraphSAGEConfig:
     out_channels:      int   = 64
     num_layers:        int   = 2
     dropout:           float = 0.4
-    aggregator:        str   = "mean"       # mean | lstm | max
+    aggregator:        str   = "max"       # mean | lstm | max
     # Which node types to produce embeddings for
     target_node_types: List[str] = field(default_factory=lambda: [
         "Student", "Job", "Skill", "Occupation", "Company",
@@ -52,12 +52,12 @@ class GraphSAGEConfig:
 @dataclass
 class TrainingConfig:
     epochs:        int   = 200
-    lr:            float = 5e-4
+    lr:            float = 1e-3
     weight_decay:  float = 1e-3  
     val_ratio:     float = 0.15
     test_ratio:    float = 0.15
     batch_size:    int   = 512
-    num_neighbors: List[int] = field(default_factory=lambda: [8, 3])
+    num_neighbors: List[int] = field(default_factory=lambda: [5, 3])
 
     # ── UPDATED: Asymmetric Neighborhood Sampling ──
     # num_neighbors: Union[List[int], Dict[Tuple[str, str, str], List[int]]] = field(

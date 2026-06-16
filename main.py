@@ -247,7 +247,8 @@ def main():
     log.info("=== Training ===")
     t0 = time.time()
     trainer = Trainer(model, train_cfg, gnn_cfg)
-    result  = trainer.train(train_data, val_pos, test_pos)
+    # result  = trainer.train(train_data, val_pos, test_pos)
+    result  = trainer.train(data)
     elapsed = time.time() - t0
     log.info("Training finished in %.1f s | Test AUC: %.4f", elapsed, result["test_auc"])
 

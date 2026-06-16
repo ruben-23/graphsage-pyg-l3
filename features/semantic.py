@@ -152,8 +152,8 @@ def _student_text(r: dict) -> str:
         parts.append(f"Student: {name}")
     if _is_valid(about_me := r.get("about_me")):
         parts.append(f"About me: {about_me}")
-    if _is_valid(major := r.get("major")):
-        parts.append(f"Major: {major}")
+    # if _is_valid(major := r.get("major")):
+    #     parts.append(f"Major: {major}")
     # if _is_valid(degree := r.get("degree_level")):
     #     parts.append(f"Degree Level: {degree}")
 
