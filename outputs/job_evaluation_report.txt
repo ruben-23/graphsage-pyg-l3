@@ -1,0 +1,1842 @@
+================================================================================
+Job-Centric Evaluation Report: Precision@10 & Recall@10
+A student is 'relevant' if they share >= 3 skills with the job.
+Results are sorted by F1-Score, then Precision, then Recall.
+================================================================================
+
+Job: "Junior Software Engineer (Web Developer/Programmer)" (ID: 205)
+  - F1-Score:    0.7368
+  - Precision@10: 0.7000
+  - Recall@10:    0.7778  (7 hits / 9 total relevant students)
+  - Relevant Students Found in Top 10: 7
+    - "Delia Gavan" (ID: 34)
+    - "George Fodor" (ID: 98)
+    - "Laura Mihai" (ID: 58)
+    - "Nicolae Banceanu" (ID: 68)
+    - "Valentina Guran" (ID: 78)
+    - "Victor Iancu" (ID: 88)
+    - "Viviana Breban" (ID: 24)
+----------------------------------------
+Job: "Founding Software Engineer" (ID: 92)
+  - F1-Score:    0.6000
+  - Precision@10: 0.6000
+  - Recall@10:    0.6000  (6 hits / 10 total relevant students)
+  - Relevant Students Found in Top 10: 6
+    - "Florin Cocora" (ID: 74)
+    - "Gabriel Ionescu" (ID: 84)
+    - "Nicolae Macovei" (ID: 54)
+    - "Petre Iordache" (ID: 104)
+    - "Victor Beldean" (ID: 30)
+    - "Viorica Codreanu" (ID: 94)
+----------------------------------------
+Job: "Early Career UX/UI Engineer" (ID: 232)
+  - F1-Score:    0.5000
+  - Precision@10: 0.5000
+  - Recall@10:    0.5000  (5 hits / 10 total relevant students)
+  - Relevant Students Found in Top 10: 5
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Nicolae Banceanu" (ID: 68)
+    - "Valentina Guran" (ID: 78)
+    - "Victor Iancu" (ID: 88)
+----------------------------------------
+Job: "Webflow Developer" (ID: 22)
+  - F1-Score:    0.4286
+  - Precision@10: 0.3000
+  - Recall@10:    0.7500  (3 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "Part-time Jr Webflow Developer" (ID: 33)
+  - F1-Score:    0.4286
+  - Precision@10: 0.3000
+  - Recall@10:    0.7500  (3 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "Remote Web Developer" (ID: 139)
+  - F1-Score:    0.4286
+  - Precision@10: 0.3000
+  - Recall@10:    0.7500  (3 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "Entry Level Programmer / Developer" (ID: 157)
+  - F1-Score:    0.4286
+  - Precision@10: 0.3000
+  - Recall@10:    0.7500  (3 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "Entry Level Front End/ Web UI HTML5 Developer" (ID: 169)
+  - F1-Score:    0.4286
+  - Precision@10: 0.3000
+  - Recall@10:    0.7500  (3 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "Data Analyst/Engineer" (ID: 143)
+  - F1-Score:    0.3871
+  - Precision@10: 0.6000
+  - Recall@10:    0.2857  (6 hits / 21 total relevant students)
+  - Relevant Students Found in Top 10: 6
+    - "Andrei Mihalache" (ID: 7)
+    - "Florin Cocora" (ID: 74)
+    - "Gabriel Ionescu" (ID: 84)
+    - "Liviu Ivan" (ID: 71)
+    - "Victor Beldean" (ID: 30)
+    - "Viorica Codreanu" (ID: 94)
+----------------------------------------
+Job: "Junior Software Engineer (AI Infrastructure)" (ID: 56)
+  - F1-Score:    0.3846
+  - Precision@10: 0.5000
+  - Recall@10:    0.3125  (5 hits / 16 total relevant students)
+  - Relevant Students Found in Top 10: 5
+    - "Bogdan Ivanescu" (ID: 45)
+    - "David Banu" (ID: 29)
+    - "Gina Iftene" (ID: 105)
+    - "Rodica Mihalache" (ID: 11)
+    - "Ruxandra Balint" (ID: 65)
+----------------------------------------
+Job: "AI Engineer" (ID: 104)
+  - F1-Score:    0.3571
+  - Precision@10: 0.5000
+  - Recall@10:    0.2778  (5 hits / 18 total relevant students)
+  - Relevant Students Found in Top 10: 5
+    - "Gabriel Chirita" (ID: 27)
+    - "Gina Moldovan" (ID: 101)
+    - "Romulus Moraru" (ID: 64)
+    - "Simona Banceanu" (ID: 44)
+    - "Tudor Breban" (ID: 51)
+----------------------------------------
+Job: "Junior Angular Developer" (ID: 17)
+  - F1-Score:    0.3529
+  - Precision@10: 0.3000
+  - Recall@10:    0.4286  (3 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
+  - F1-Score:    0.3333
+  - Precision@10: 0.6000
+  - Recall@10:    0.2308  (6 hits / 26 total relevant students)
+  - Relevant Students Found in Top 10: 6
+    - "Denisa Draghici" (ID: 60)
+    - "Eugen Ciorba" (ID: 75)
+    - "Gina Iftene" (ID: 105)
+    - "Horatiu Galan" (ID: 102)
+    - "Roxana Isac" (ID: 55)
+    - "Vlad Georgescu" (ID: 118)
+----------------------------------------
+Job: "Front End Engineer - UI / UX" (ID: 117)
+  - F1-Score:    0.3333
+  - Precision@10: 0.4000
+  - Recall@10:    0.2857  (4 hits / 14 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "George Fodor" (ID: 98)
+    - "Marian Beldean" (ID: 48)
+    - "Nicolae Banceanu" (ID: 68)
+    - "Victor Iancu" (ID: 88)
+----------------------------------------
+Job: "Junior Dev Ops Engineer" (ID: 227)
+  - F1-Score:    0.3333
+  - Precision@10: 0.4000
+  - Recall@10:    0.2857  (4 hits / 14 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "David Banu" (ID: 29)
+    - "Mihai Breban" (ID: 59)
+    - "Roxana Gavan" (ID: 93)
+    - "Victor Cojanu" (ID: 49)
+----------------------------------------
+Job: "Software Engineer - Full Stack - Internal AI Tools Team" (ID: 89)
+  - F1-Score:    0.3158
+  - Precision@10: 0.3000
+  - Recall@10:    0.3333  (3 hits / 9 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "ArchivesSpace Developer - Junior" (ID: 185)
+  - F1-Score:    0.3077
+  - Precision@10: 0.2000
+  - Recall@10:    0.6667  (2 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Nicolae Banceanu" (ID: 68)
+    - "Victor Iancu" (ID: 88)
+----------------------------------------
+Job: "Entry Level Python Developer" (ID: 130)
+  - F1-Score:    0.2857
+  - Precision@10: 0.2000
+  - Recall@10:    0.5000  (2 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Gina Moldovan" (ID: 101)
+    - "Nicolae Iordache" (ID: 61)
+----------------------------------------
+Job: "Entry Level Engineer/Developer" (ID: 137)
+  - F1-Score:    0.2857
+  - Precision@10: 0.2000
+  - Recall@10:    0.5000  (2 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Lucian Botea" (ID: 9)
+    - "Roxana Gavan" (ID: 93)
+----------------------------------------
+Job: "Junior Developer" (ID: 188)
+  - F1-Score:    0.2857
+  - Precision@10: 0.2000
+  - Recall@10:    0.5000  (2 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Delia Gavan" (ID: 34)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "Junior Python Engineer" (ID: 39)
+  - F1-Score:    0.2857
+  - Precision@10: 0.7000
+  - Recall@10:    0.1795  (7 hits / 39 total relevant students)
+  - Relevant Students Found in Top 10: 7
+    - "Alina Chiruta" (ID: 21)
+    - "Bogdan Ivanescu" (ID: 45)
+    - "George Luca" (ID: 85)
+    - "Laura Cocora" (ID: 77)
+    - "Paul Banica" (ID: 47)
+    - "Rodica Mihalache" (ID: 11)
+    - "Viviana Damian" (ID: 28)
+----------------------------------------
+Job: "Associate, Application Engineer" (ID: 64)
+  - F1-Score:    0.2857
+  - Precision@10: 0.4000
+  - Recall@10:    0.2222  (4 hits / 18 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "Gabriel Chirita" (ID: 27)
+    - "Liviu Ivan" (ID: 71)
+    - "Nadia Apostol" (ID: 17)
+    - "Stefan Blaga" (ID: 96)
+----------------------------------------
+Job: "Associate Software Engineer (Full-Stack) - Client Enablement" (ID: 223)
+  - F1-Score:    0.2727
+  - Precision@10: 0.3000
+  - Recall@10:    0.2500  (3 hits / 12 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Ana Guran" (ID: 79)
+    - "Eduard Draghici" (ID: 35)
+    - "Ruxandra Ganea" (ID: 109)
+----------------------------------------
+Job: "Junior Backend JavaScript Developer" (ID: 48)
+  - F1-Score:    0.2500
+  - Precision@10: 0.3000
+  - Recall@10:    0.2143  (3 hits / 14 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "AI Full Stack Developer" (ID: 191)
+  - F1-Score:    0.2353
+  - Precision@10: 0.4000
+  - Recall@10:    0.1667  (4 hits / 24 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "Ana Guran" (ID: 79)
+    - "Denisa Draghici" (ID: 60)
+    - "Eduard Draghici" (ID: 35)
+    - "Marian Galan" (ID: 16)
+----------------------------------------
+Job: "C++ Developer" (ID: 19)
+  - F1-Score:    0.2353
+  - Precision@10: 0.2000
+  - Recall@10:    0.2857  (2 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Marina Farcas" (ID: 13)
+    - "Valentin Moldovan" (ID: 107)
+----------------------------------------
+Job: "Front End GUI Developer / Software Engineer" (ID: 30)
+  - F1-Score:    0.2353
+  - Precision@10: 0.2000
+  - Recall@10:    0.2857  (2 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+----------------------------------------
+Job: "Programmer" (ID: 181)
+  - F1-Score:    0.2143
+  - Precision@10: 0.3000
+  - Recall@10:    0.1667  (3 hits / 18 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Gavan" (ID: 34)
+    - "Laura Mihai" (ID: 58)
+    - "Valentina Guran" (ID: 78)
+----------------------------------------
+Job: "Software Engineer" (ID: 84)
+  - F1-Score:    0.2105
+  - Precision@10: 0.4000
+  - Recall@10:    0.1429  (4 hits / 28 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "Bogdan Mihai" (ID: 33)
+    - "Delia Iordache" (ID: 50)
+    - "Robert Dumitru" (ID: 67)
+    - "Rodica Mihalache" (ID: 11)
+----------------------------------------
+Job: "Entry Level Software Developer" (ID: 129)
+  - F1-Score:    0.2000
+  - Precision@10: 0.2000
+  - Recall@10:    0.2000  (2 hits / 10 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Andrei Ionescu" (ID: 110)
+    - "Andrei Mihalache" (ID: 7)
+----------------------------------------
+Job: "Junior Software Developer" (ID: 219)
+  - F1-Score:    0.1905
+  - Precision@10: 0.4000
+  - Recall@10:    0.1250  (4 hits / 32 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "Denisa Draghici" (ID: 60)
+    - "Ruxandra Ganea" (ID: 109)
+    - "Sonia Blaga" (ID: 92)
+    - "Viviana Damian" (ID: 28)
+----------------------------------------
+Job: "Embedded Software Engineer" (ID: 97)
+  - F1-Score:    0.1875
+  - Precision@10: 0.3000
+  - Recall@10:    0.1364  (3 hits / 22 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Marina Farcas" (ID: 13)
+    - "Octavian Aldea" (ID: 23)
+    - "Robert Dumitru" (ID: 67)
+----------------------------------------
+Job: "Journeyman Software Developer" (ID: 29)
+  - F1-Score:    0.1818
+  - Precision@10: 0.3000
+  - Recall@10:    0.1304  (3 hits / 23 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Mircea Giurca" (ID: 90)
+    - "Olivia Fodor" (ID: 73)
+    - "Roxana Gavan" (ID: 93)
+----------------------------------------
+Job: "Entry Level Backend Developer" (ID: 164)
+  - F1-Score:    0.1778
+  - Precision@10: 0.4000
+  - Recall@10:    0.1143  (4 hits / 35 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "Andrei Ionescu" (ID: 110)
+    - "Florin Cocora" (ID: 74)
+    - "Romulus Moraru" (ID: 64)
+    - "Simona Chirila" (ID: 131)
+----------------------------------------
+Job: "Junior Software Engineer" (ID: 110)
+  - F1-Score:    0.1765
+  - Precision@10: 0.3000
+  - Recall@10:    0.1250  (3 hits / 24 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Horatiu Galan" (ID: 102)
+    - "Ruxandra Ganea" (ID: 109)
+    - "Viviana Damian" (ID: 28)
+----------------------------------------
+Job: "Junior AI Developer" (ID: 190)
+  - F1-Score:    0.1714
+  - Precision@10: 0.3000
+  - Recall@10:    0.1200  (3 hits / 25 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Nicolae Macovei" (ID: 54)
+    - "Romulus Moraru" (ID: 64)
+    - "Simona Banceanu" (ID: 44)
+----------------------------------------
+Job: "Full Stack Developer" (ID: 15)
+  - F1-Score:    0.1702
+  - Precision@10: 0.4000
+  - Recall@10:    0.1081  (4 hits / 37 total relevant students)
+  - Relevant Students Found in Top 10: 4
+    - "Alina Chiruta" (ID: 21)
+    - "Marius Ardelean" (ID: 5)
+    - "Mircea Giurca" (ID: 90)
+    - "Sofia Cretu" (ID: 70)
+----------------------------------------
+Job: "Software Engineer II" (ID: 66)
+  - F1-Score:    0.1667
+  - Precision@10: 0.2000
+  - Recall@10:    0.1429  (2 hits / 14 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Alina Chiruta" (ID: 21)
+    - "Marina Farcas" (ID: 13)
+----------------------------------------
+Job: "Embedded Software Engineer" (ID: 75)
+  - F1-Score:    0.1622
+  - Precision@10: 0.3000
+  - Recall@10:    0.1111  (3 hits / 27 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Delia Iordache" (ID: 50)
+    - "Denisa Ganea" (ID: 89)
+    - "Robert Dumitru" (ID: 67)
+----------------------------------------
+Job: "Software Developer, Associate" (ID: 14)
+  - F1-Score:    0.1600
+  - Precision@10: 0.2000
+  - Recall@10:    0.1333  (2 hits / 15 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Claudia Hutu" (ID: 22)
+    - "Nadia Apostol" (ID: 17)
+----------------------------------------
+Job: "Mission Software Engineer, Public Sector" (ID: 184)
+  - F1-Score:    0.1600
+  - Precision@10: 0.2000
+  - Recall@10:    0.1333  (2 hits / 15 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Alina Chiruta" (ID: 21)
+    - "Toma Dascalu" (ID: 31)
+----------------------------------------
+Job: "Junior Software Engineer" (ID: 38)
+  - F1-Score:    0.1538
+  - Precision@10: 0.2000
+  - Recall@10:    0.1250  (2 hits / 16 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Denisa Draghici" (ID: 60)
+    - "Florin Cocora" (ID: 74)
+----------------------------------------
+Job: "Full Stack Developer" (ID: 1)
+  - F1-Score:    0.1463
+  - Precision@10: 0.3000
+  - Recall@10:    0.0968  (3 hits / 31 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Eduard Draghici" (ID: 35)
+    - "Ruxandra Ganea" (ID: 109)
+    - "Valentin Deleanu" (ID: 52)
+----------------------------------------
+Job: "Software Developer Engineer Test - Mobile Apps" (ID: 62)
+  - F1-Score:    0.1429
+  - Precision@10: 0.1000
+  - Recall@10:    0.2500  (1 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Natalia Dima" (ID: 38)
+----------------------------------------
+Job: "C/C++ Software Engineer II - Comms" (ID: 80)
+  - F1-Score:    0.1379
+  - Precision@10: 0.2000
+  - Recall@10:    0.1053  (2 hits / 19 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Bogdan Mihai" (ID: 33)
+    - "Robert Dumitru" (ID: 67)
+----------------------------------------
+Job: "AI Software Developer" (ID: 176)
+  - F1-Score:    0.1304
+  - Precision@10: 0.3000
+  - Recall@10:    0.0833  (3 hits / 36 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Denisa Draghici" (ID: 60)
+    - "Denisa Ganea" (ID: 89)
+    - "Victor Cojanu" (ID: 49)
+----------------------------------------
+Job: "Jr. Software Developer" (ID: 34)
+  - F1-Score:    0.1250
+  - Precision@10: 0.2000
+  - Recall@10:    0.0909  (2 hits / 22 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Eduard Draghici" (ID: 35)
+    - "Ruxandra Ganea" (ID: 109)
+----------------------------------------
+Job: "junior data scientist/Data engineer/Software developer" (ID: 108)
+  - F1-Score:    0.1250
+  - Precision@10: 0.1000
+  - Recall@10:    0.1667  (1 hits / 6 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Paul Ionescu" (ID: 37)
+----------------------------------------
+Job: "Software Engineer, Connectors Framework" (ID: 120)
+  - F1-Score:    0.1176
+  - Precision@10: 0.1000
+  - Recall@10:    0.1429  (1 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Alexandru Luca" (ID: 91)
+----------------------------------------
+Job: "Entry Level Software Developer 2026" (ID: 136)
+  - F1-Score:    0.1176
+  - Precision@10: 0.1000
+  - Recall@10:    0.1429  (1 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Marina Farcas" (ID: 13)
+----------------------------------------
+Job: "Junior Developer" (ID: 183)
+  - F1-Score:    0.1091
+  - Precision@10: 0.3000
+  - Recall@10:    0.0667  (3 hits / 45 total relevant students)
+  - Relevant Students Found in Top 10: 3
+    - "Alina Chiruta" (ID: 21)
+    - "Marian Galan" (ID: 16)
+    - "Viviana Damian" (ID: 28)
+----------------------------------------
+Job: "Software Developer" (ID: 21)
+  - F1-Score:    0.1053
+  - Precision@10: 0.1000
+  - Recall@10:    0.1111  (1 hits / 9 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Claudia Hutu" (ID: 22)
+----------------------------------------
+Job: "Software Developer / Programmer 3" (ID: 107)
+  - F1-Score:    0.1053
+  - Precision@10: 0.1000
+  - Recall@10:    0.1111  (1 hits / 9 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Marian Moraru" (ID: 46)
+----------------------------------------
+Job: "Front-End WebApp Software Developer (Junior)" (ID: 36)
+  - F1-Score:    0.1026
+  - Precision@10: 0.2000
+  - Recall@10:    0.0690  (2 hits / 29 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Robert Dumitru" (ID: 67)
+    - "Victor Cojanu" (ID: 49)
+----------------------------------------
+Job: "Early Career Software Developer" (ID: 224)
+  - F1-Score:    0.1026
+  - Precision@10: 0.2000
+  - Recall@10:    0.0690  (2 hits / 29 total relevant students)
+  - Relevant Students Found in Top 10: 2
+    - "Denisa Draghici" (ID: 60)
+    - "Ruxandra Ganea" (ID: 109)
+----------------------------------------
+Job: "Java Developer/Automation Tester Junior" (ID: 202)
+  - F1-Score:    0.0952
+  - Precision@10: 0.1000
+  - Recall@10:    0.0909  (1 hits / 11 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Mircea Giurca" (ID: 90)
+----------------------------------------
+Job: "Junior Software Developer" (ID: 211)
+  - F1-Score:    0.0909
+  - Precision@10: 0.1000
+  - Recall@10:    0.0833  (1 hits / 12 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Laura Cocora" (ID: 77)
+----------------------------------------
+Job: "Junior Python Developer" (ID: 43)
+  - F1-Score:    0.0870
+  - Precision@10: 0.1000
+  - Recall@10:    0.0769  (1 hits / 13 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Liviu Ivan" (ID: 71)
+----------------------------------------
+Job: "mHealth / Mobile Application Developer" (ID: 6)
+  - F1-Score:    0.0833
+  - Precision@10: 0.1000
+  - Recall@10:    0.0714  (1 hits / 14 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Iulian Lazar" (ID: 53)
+----------------------------------------
+Job: "Software Engineer" (ID: 123)
+  - F1-Score:    0.0741
+  - Precision@10: 0.1000
+  - Recall@10:    0.0588  (1 hits / 17 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Toma Dascalu" (ID: 31)
+----------------------------------------
+Job: "Intermediate Software Developer" (ID: 11)
+  - F1-Score:    0.0714
+  - Precision@10: 0.1000
+  - Recall@10:    0.0556  (1 hits / 18 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Valentin Deleanu" (ID: 52)
+----------------------------------------
+Job: "Mid-Level java developer" (ID: 25)
+  - F1-Score:    0.0714
+  - Precision@10: 0.1000
+  - Recall@10:    0.0556  (1 hits / 18 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Ruxandra Balint" (ID: 65)
+----------------------------------------
+Job: "Junior Software Engineer" (ID: 54)
+  - F1-Score:    0.0690
+  - Precision@10: 0.1000
+  - Recall@10:    0.0526  (1 hits / 19 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Iulian Lazar" (ID: 53)
+----------------------------------------
+Job: "Full Stack Software Developer (TS/SCI)" (ID: 175)
+  - F1-Score:    0.0690
+  - Precision@10: 0.1000
+  - Recall@10:    0.0526  (1 hits / 19 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Bogdan Ivanescu" (ID: 45)
+----------------------------------------
+Job: "Jr Developer Intern" (ID: 196)
+  - F1-Score:    0.0690
+  - Precision@10: 0.1000
+  - Recall@10:    0.0526  (1 hits / 19 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Denisa Draghici" (ID: 60)
+----------------------------------------
+Job: "Data Engineer and Application Developer" (ID: 93)
+  - F1-Score:    0.0645
+  - Precision@10: 0.1000
+  - Recall@10:    0.0476  (1 hits / 21 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Denisa Draghici" (ID: 60)
+----------------------------------------
+Job: "AI Fullstack Software Engineer-Intern" (ID: 76)
+  - F1-Score:    0.0541
+  - Precision@10: 0.1000
+  - Recall@10:    0.0370  (1 hits / 27 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Gina Iftene" (ID: 105)
+----------------------------------------
+Job: "Software Engineer - Front End Angular" (ID: 204)
+  - F1-Score:    0.0541
+  - Precision@10: 0.1000
+  - Recall@10:    0.0370  (1 hits / 27 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Laura Mihai" (ID: 58)
+----------------------------------------
+Job: "Software Engineer, Level 1" (ID: 146)
+  - F1-Score:    0.0408
+  - Precision@10: 0.1000
+  - Recall@10:    0.0256  (1 hits / 39 total relevant students)
+  - Relevant Students Found in Top 10: 1
+    - "Adrian Maxim" (ID: 99)
+----------------------------------------
+Job: "Junior Full Stack Developer" (ID: 0)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 15 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Mid-Level Software Developer - C++" (ID: 2)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer, Intermediate" (ID: 3)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Java Developer" (ID: 4)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Remote Junior Java Developer - Full-Stack Entry-Level" (ID: 5)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Salesforce Developer" (ID: 7)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "OneStream Developer" (ID: 8)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Mixed Reality Developer" (ID: 9)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Web Site Developer" (ID: 10)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Web Developer" (ID: 12)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Oracle OIC Developer/Admin" (ID: 13)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Front End Developer" (ID: 16)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer, Mid" (ID: 18)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Jr. SQL Developer" (ID: 20)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Mid Level Developer" (ID: 23)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: ".Net Full Stack Developer" (ID: 24)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 9 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "MSBI Developer" (ID: 26)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Engineer, S3 Request Processing" (ID: 27)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Forward Deployed Software Engineer, U.S. Department of War" (ID: 28)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 5 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "JUNIOR SOFTWARE DEVELOPER/ANALYST" (ID: 31)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "APPRENTICE SOFTWARE DEVELOPER" (ID: 32)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Salesforce Developer" (ID: 35)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Maximo Junior Developer" (ID: 37)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "jr full stack python engineer" (ID: 40)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Python Developer" (ID: 41)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Python Developer" (ID: 42)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Python Developer/Trainer" (ID: 44)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Python - Software Engineer, AI" (ID: 45)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Python Developer" (ID: 46)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior React JS Developer" (ID: 49)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "JavaScript / DOJO Developer" (ID: 50)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "JavaScript Developer" (ID: 51)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 11 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "React.js / Node.js Developer" (ID: 52)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 10 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer JavaScript" (ID: 53)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Jr. Software Engineer" (ID: 55)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer 1" (ID: 57)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Engineer" (ID: 58)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Remote Software Developer" (ID: 59)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry level software developer / Junior data engineer" (ID: 60)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer – HWIL Simulation" (ID: 61)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Dev Engineer, S3 Express One Zone" (ID: 63)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer" (ID: 65)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer I" (ID: 67)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Engineer" (ID: 68)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Eng II" (ID: 69)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Network Software Development Engineer, High Speed Network" (ID: 70)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Production Support Engineer - AEM / Adobe Journey Optimizer" (ID: 71)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software engineer with AIOT skills" (ID: 72)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 6 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Engineer I" (ID: 73)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 5 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Engineer II, Direct Fulfilment" (ID: 74)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Flight Software Engineer (I, II, or III)" (ID: 77)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer III, Infrastructure, Google Cloud Security and Privacy" (ID: 78)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Dev Engineer 2" (ID: 79)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Modeling and Simulation Software Engineers" (ID: 81)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer C" (ID: 82)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer | Market Data | Libraries & Tools" (ID: 83)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Application Development Engineer" (ID: 85)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Engineer - Treasury Tech" (ID: 86)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Embedded Software Engineer Intern, Implant Embedded Systems" (ID: 87)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Mid-Level Software Engineer" (ID: 88)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Avionics Software Developer" (ID: 90)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Intermediate Software Engineer" (ID: 91)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 13 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software development engineer, Foundational Security" (ID: 94)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer" (ID: 95)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer Associate - Control Platform" (ID: 96)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer" (ID: 98)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 8 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Office Assistant" (ID: 99)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Inside Sales Contractor" (ID: 100)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Customer Support Manager" (ID: 101)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Copywriter" (ID: 102)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Content Reviewer - US" (ID: 103)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry level Java aws programmer/junior data scientist AI engineer" (ID: 105)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 12 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer Java" (ID: 106)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer - Backend" (ID: 109)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 9 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Python Software Engineer for Flight Dynamics" (ID: 111)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Systems Software Engineer" (ID: 112)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Engineer in Test" (ID: 113)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Go Developer / Golang Developer/ Kubernetes engineer" (ID: 114)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Marketing Manager, Content & AI Enablement" (ID: 115)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer Level 1" (ID: 116)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Engineer" (ID: 118)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer" (ID: 119)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer" (ID: 121)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "CNO Analyst Programmer, Junior" (ID: 122)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer" (ID: 124)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Jr. Python Developer for Cyber Program (TS/SCI Required)" (ID: 125)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Developer - Apprentice" (ID: 126)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Applications Developer" (ID: 127)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Python Developer (Entry Level)" (ID: 128)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 10 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level React Developer" (ID: 131)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 5 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Java Fullstack Developer" (ID: 132)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer - Entry Level" (ID: 133)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Level Software Developer" (ID: 134)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Graphic Designer" (ID: 135)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Java Developer" (ID: 138)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Java Developer" (ID: 140)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Java Developer, Entry-Level" (ID: 141)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry level_New graduates (Computer Science/CIS)" (ID: 142)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Production Programmer - Entry Level SQL Developer" (ID: 144)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry-level MuleSoft Junior Developer" (ID: 145)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 17 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Web Developer" (ID: 147)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Physics/Math Graduate - Entry Level Software Developer" (ID: 148)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer I" (ID: 149)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Artificial Intelligence Engineer- Entry Level" (ID: 150)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Developer" (ID: 151)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry-Level Java Developer" (ID: 152)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Remote Entry-Level Web/AWS Developer" (ID: 153)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Web Developer" (ID: 154)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Engineer" (ID: 155)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry level Java developer" (ID: 156)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry level Java Developer" (ID: 158)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Senior Software Engineer" (ID: 159)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Web Application Developer" (ID: 160)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "On-Site Entry-Level Software Developer – NAS/FAA STARS" (ID: 161)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Developer" (ID: 162)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Java Developer - Entry Level" (ID: 163)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Python Developer" (ID: 165)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Engineer" (ID: 166)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Java Developer" (ID: 167)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Cleared Windows CNO Developer & Analyst (Entry-Level)" (ID: 168)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer - Entry Level" (ID: 170)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 5 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry level software Developer" (ID: 171)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer" (ID: 172)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 5 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Python Software Engineer" (ID: 173)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 8 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Engineer" (ID: 174)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Unreal Programmer" (ID: 177)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer" (ID: 178)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 5 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "MidLevel Software Developer" (ID: 179)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer II, Autonomy Behaviors (R4588)" (ID: 180)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer - Python" (ID: 182)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 6 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer" (ID: 186)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Engineer" (ID: 187)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Youth, Teen, and Family Community Recreation Programmer I" (ID: 189)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer" (ID: 192)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Engineer - Ruby" (ID: 193)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 8 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer (Junior-Level)" (ID: 194)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer" (ID: 195)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Engineer" (ID: 197)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 10 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Java Software Engineer" (ID: 198)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Jr. Software Engineer" (ID: 199)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 5 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Full Stack Developer" (ID: 200)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Intern Junior Programmer" (ID: 201)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "SCADA Developer" (ID: 203)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Development Engineer II, Agents" (ID: 206)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "System Development Engineer, ADC - RAPP (Route 53 and Perimeter Protection)" (ID: 207)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Maximo Junior Developer" (ID: 208)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer (Power Platform)" (ID: 209)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Developer" (ID: 210)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 26 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Developer - Java and SQL C#.NET" (ID: 212)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 6 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Jr Software Engineer" (ID: 213)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 10 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer (Entry Level)" (ID: 214)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Developer" (ID: 215)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level .NET Software Developer" (ID: 216)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Programmer 1 - Junior Web Developer" (ID: 217)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer in Test" (ID: 218)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Jr Level Software Developer" (ID: 220)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 13 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Cyber Software Engineer" (ID: 221)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer" (ID: 222)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry-Level Java Developer" (ID: 225)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 9 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Developer" (ID: 226)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Web Developer" (ID: 228)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Web Developer" (ID: 229)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Programmer Analyst" (ID: 230)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 4 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Jr Level Software Developer" (ID: 231)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 12 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Dot Net Developer" (ID: 233)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 7 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer, Level 0" (ID: 234)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Web Developer" (ID: 235)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Java Developer" (ID: 236)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 6 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Developer" (ID: 237)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Web developer" (ID: 238)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Software Developer" (ID: 239)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry Level Full Stack Developer" (ID: 240)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 6 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry-Level Web Developer" (ID: 241)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Junior Software Developer" (ID: 242)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Software Engineer" (ID: 243)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 8 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+Job: "Entry-Level Programmer Analyst: C#, ASP.NET & Web Apps" (ID: 244)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant students)
+  - Relevant Students Found in Top 10: 0
+    - (None)
+----------------------------------------
+
+================================================================================
+Overall Average Metrics
+================================================================================
+  - Average Precision@10: 0.0747
+  - Average Recall@10:    0.0659
+================================================================================

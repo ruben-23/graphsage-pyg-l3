@@ -14,7 +14,7 @@ NEO4J_PASSWORD = "Test1234"
 # ── Ollama ───────────────────────────────────────────────────────────────────
 OLLAMA_BASE_URL   = "http://localhost:11434"
 OLLAMA_MODEL      = "qwen3-embedding:8b"
-EMBEDDING_DIM     = 128          # Output dimension for the embedding model.
+EMBEDDING_DIM     = 256          # Output dimension for the embedding model.
 
 # ── Feature dimensions ───────────────────────────────────────────────────────
 STRUCTURED_DIM: dict[str, int] = {
@@ -39,8 +39,8 @@ class GraphSAGEConfig:
     hidden_channels:   int   = 128
     out_channels:      int   = 64
     num_layers:        int   = 2
-    dropout:           float = 0.4
-    aggregator:        str   = "max"       # mean | lstm | max
+    dropout:           float = 0.2
+    aggregator:        str   = "mean"       # mean | lstm | max
     # Which node types to produce embeddings for
     target_node_types: List[str] = field(default_factory=lambda: [
         "Student", "Job", "Skill", "Occupation", "Company",
@@ -52,7 +52,7 @@ class GraphSAGEConfig:
 @dataclass
 class TrainingConfig:
     epochs:        int   = 200
-    lr:            float = 1e-3
+    lr:            float = 5e-4
     weight_decay:  float = 1e-3  
     val_ratio:     float = 0.15
     test_ratio:    float = 0.15
@@ -108,4 +108,6 @@ class TrainingConfig:
 OUTPUT_DIR        = "outputs"
 CHECKPOINT_PATH   = f"{OUTPUT_DIR}/best_model.pt"
 EMBEDDINGS_PATH   = f"{OUTPUT_DIR}/embeddings.pkl"
+NODES_DATA_PATH   = f"{OUTPUT_DIR}/nodes_data.pkl"
+GRAPH_DATA_PATH   = f"{OUTPUT_DIR}/pyg_graph.pt"
 PLOTS_DIR         = f"{OUTPUT_DIR}/plots"

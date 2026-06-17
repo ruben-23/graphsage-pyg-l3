@@ -40,15 +40,17 @@ _NODE_QUERIES: Dict[str, str] = {
     """,
     "Job": """
         MATCH (j:Job)
-        RETURN j.job_id            AS job_id,
-               j.title             AS title,
-               j.clean_description       AS description,
-               j.experience_level  AS experience_level,
-               j.job_type          AS job_type,
-               j.salary            AS salary,
-               j.currency          AS currency,
-               j.remote            AS remote,
-               j.location          AS location
+        WHERE NOT (j.experience_level IN ['senior', 'principal', 'lead'])
+        RETURN
+            j.job_id            AS job_id,
+            j.title             AS title,
+            j.clean_description AS description,
+            j.experience_level  AS experience_level,
+            j.job_type          AS job_type,
+            j.salary            AS salary,
+            j.currency          AS currency,
+            j.remote            AS remote,
+            j.location          AS location
     """,
     "Company": """
         MATCH (c:Company)

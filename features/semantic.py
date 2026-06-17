@@ -150,12 +150,12 @@ def _student_text(r: dict) -> str:
     parts = []
     if _is_valid(name := r.get("name")):
         parts.append(f"Student: {name}")
-    if _is_valid(about_me := r.get("about_me")):
-        parts.append(f"About me: {about_me}")
-    # if _is_valid(major := r.get("major")):
-    #     parts.append(f"Major: {major}")
-    # if _is_valid(degree := r.get("degree_level")):
-    #     parts.append(f"Degree Level: {degree}")
+    # if _is_valid(about_me := r.get("about_me")):
+    #     parts.append(f"About me: {about_me}")
+    if _is_valid(major := r.get("major")):
+        parts.append(f"Major: {major}")
+    if _is_valid(degree := r.get("degree_level")):
+        parts.append(f"Degree Level: {degree}")
 
     
     return "\n".join(parts) if parts else "Student Profile"
@@ -179,8 +179,8 @@ def _company_text(r: dict) -> str:
     parts = []
     if _is_valid(name := r.get("name")):
         parts.append(f"Company: {name}")
-    # if _is_valid(industry := r.get("industry")):
-    #     parts.append(f"Industry: {industry}")
+    if _is_valid(industry := r.get("industry")):
+        parts.append(f"Industry: {industry}")
     if _is_valid(size := r.get("size")):
         parts.append(f"Size: {size}")
         

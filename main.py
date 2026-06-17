@@ -37,8 +37,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 from config.settings import (
     GraphSAGEConfig, TrainingConfig,
-    CHECKPOINT_PATH, EMBEDDINGS_PATH, PLOTS_DIR,
-    feature_dim,
+    CHECKPOINT_PATH, EMBEDDINGS_PATH, NODES_DATA_PATH, GRAPH_DATA_PATH,
+    PLOTS_DIR, feature_dim,
 )
 from data.neo4j_loader import Neo4jLoader
 from data.graph_builder import GraphBuilder, NODE_ID_FIELDS
@@ -214,6 +214,9 @@ def main():
 
     print_graph_summary(nodes, edges, feature_tensors)
 
+    torch.save(data, GRAPH_DATA_PATH)
+    log.info("PyG graph data saved -> %s", GRAPH_DATA_PATH)
+
     # ── Step 4: Build model ───────────────────────────────────────────────────
     log.info("=== Constructing HeteroGraphSAGE ===")
     in_channels_dict = {
@@ -259,9 +262,8 @@ def main():
     log.info("Embeddings saved -> %s", EMBEDDINGS_PATH)
 
     # Save node data for recommendation script
-    nodes_data_path = "outputs/nodes_data.pkl"
-    save_pickle(nodes, nodes_data_path)
-    log.info("Node data saved for recommendation script -> %s", nodes_data_path)
+    save_pickle(nodes, NODES_DATA_PATH)
+    log.info("Node data saved for recommendation script -> %s", NODES_DATA_PATH)
 
     # ── Step 8: Write back to Neo4j ───────────────────────────────────────────
     if loader is not None and not args.no_write_back:

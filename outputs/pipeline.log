@@ -1,171 +1,104 @@
-2026-06-15 19:52:50,127  INFO      __main__  === Loading data from Neo4j ===
-2026-06-15 19:52:50,127  INFO      data.neo4j_loader  Connected to Neo4j at bolt://localhost:7687
-2026-06-15 19:52:50,198  INFO      data.neo4j_loader  Loaded 150 Student nodes
-2026-06-15 19:52:50,226  INFO      data.neo4j_loader  Loaded 491 Job nodes
-2026-06-15 19:52:50,244  INFO      data.neo4j_loader  Loaded 356 Company nodes
-2026-06-15 19:52:50,307  INFO      data.neo4j_loader  Loaded 1671 Skill nodes
-2026-06-15 19:52:50,320  INFO      data.neo4j_loader  Loaded 70 Occupation nodes
-2026-06-15 19:52:50,332  INFO      data.neo4j_loader  Loaded 259 Project nodes
-2026-06-15 19:52:50,345  INFO      data.neo4j_loader  Loaded 254 Course nodes
-2026-06-15 19:52:50,354  INFO      data.neo4j_loader  Loaded 126 Diploma nodes
-2026-06-15 19:52:50,395  INFO      data.neo4j_loader  Loaded 1355 KNOWS edges
-2026-06-15 19:52:50,573  INFO      data.neo4j_loader  Loaded 6824 REQUIRES edges
-2026-06-15 19:52:50,585  INFO      data.neo4j_loader  Loaded 491 POSTS edges
-2026-06-15 19:52:50,594  INFO      data.neo4j_loader  Loaded 259 CREATED edges
-2026-06-15 19:52:50,615  INFO      data.neo4j_loader  Loaded 797 BUILT_WITH edges
-2026-06-15 19:52:50,628  INFO      data.neo4j_loader  Loaded 254 COMPLETED edges
-2026-06-15 19:52:50,636  INFO      data.neo4j_loader  Loaded 126 EARNED edges
-2026-06-15 19:52:50,650  INFO      data.neo4j_loader  Loaded 472 COVERS edges
-2026-06-15 19:52:50,659  INFO      data.neo4j_loader  Loaded 238 CERTIFIES edges
-2026-06-15 19:52:50,659  INFO      __main__  === Building feature tensors ===
-2026-06-15 19:52:50,659  INFO      features.pipeline  === Building semantic texts ===
-2026-06-15 19:52:50,660  INFO      features.semantic  Built 150 semantic texts for Student. Sample: Student: Nora Blaga
-About me: I'm Nora Blaga, a first-year Computer Science stud
-2026-06-15 19:52:50,663  INFO      features.semantic  Built 491 semantic texts for Job. Sample: Role: Senior Mobile Software Developer
-Description: Senior Mobile Software Devel
-2026-06-15 19:52:50,663  INFO      features.semantic  Built 356 semantic texts for Company. Sample: Company: NeevSys Inc
-Size: small
-2026-06-15 19:52:50,665  INFO      features.semantic  Built 1671 semantic texts for Skill. Sample: Skill: Android | Sub-group: Frameworks & Libraries
-2026-06-15 19:52:50,665  INFO      features.semantic  Built 70 semantic texts for Occupation. Sample: Occupation: Software Architect | Specialization: Software Developer | Job Family
-2026-06-15 19:52:50,665  INFO      features.semantic  Built 259 semantic texts for Project. Sample: Project: Microservices E-commerce Backend
-Details: A set of loosely coupled micr
-2026-06-15 19:52:50,666  INFO      features.semantic  Built 254 semantic texts for Course. Sample: Course: Data Structures and Algorithms
-Curriculum: Comprehensive study of fundam
-2026-06-15 19:52:50,666  INFO      features.semantic  Built 126 semantic texts for Diploma. Sample: Diploma: AWS Certified Cloud Practitioner
-Details: Foundational certification va
-2026-06-15 19:52:50,666  INFO      features.pipeline  === Embedding with Ollama ===
-2026-06-15 19:52:50,666  INFO      features.pipeline    Embedding 150 Student nodes …
-2026-06-15 19:53:19,693  INFO      features.embedder  Embedded 150 texts total
-2026-06-15 19:53:19,694  INFO      features.pipeline    Student semantic shape: (150, 128)
-2026-06-15 19:53:19,694  INFO      features.pipeline    Embedding 491 Job nodes …
-2026-06-15 19:54:16,885  INFO      features.embedder    embedded 320 / 491 texts
-2026-06-15 19:54:37,593  INFO      features.embedder  Embedded 491 texts total
-2026-06-15 19:54:37,596  INFO      features.pipeline    Job semantic shape: (491, 128)
-2026-06-15 19:54:37,596  INFO      features.pipeline    Embedding 356 Company nodes …
-2026-06-15 19:55:00,930  INFO      features.embedder    embedded 320 / 356 texts
-2026-06-15 19:55:01,327  INFO      features.embedder  Embedded 356 texts total
-2026-06-15 19:55:01,330  INFO      features.pipeline    Company semantic shape: (356, 128)
-2026-06-15 19:55:01,330  INFO      features.pipeline    Embedding 1671 Skill nodes …
-2026-06-15 19:55:27,866  INFO      features.embedder    embedded 320 / 1671 texts
-2026-06-15 19:55:51,687  INFO      features.embedder    embedded 640 / 1671 texts
-2026-06-15 19:56:15,517  INFO      features.embedder    embedded 960 / 1671 texts
-2026-06-15 19:56:39,433  INFO      features.embedder    embedded 1280 / 1671 texts
-2026-06-15 19:57:03,440  INFO      features.embedder    embedded 1600 / 1671 texts
-2026-06-15 19:57:06,456  INFO      features.embedder  Embedded 1671 texts total
-2026-06-15 19:57:06,463  INFO      features.pipeline    Skill semantic shape: (1671, 128)
-2026-06-15 19:57:06,464  INFO      features.pipeline    Embedding 70 Occupation nodes …
-2026-06-15 19:57:12,725  INFO      features.embedder  Embedded 70 texts total
-2026-06-15 19:57:12,729  INFO      features.pipeline    Occupation semantic shape: (70, 128)
-2026-06-15 19:57:12,730  INFO      features.pipeline    Embedding 259 Project nodes …
-2026-06-15 19:57:31,236  INFO      features.embedder  Embedded 259 texts total
-2026-06-15 19:57:31,237  INFO      features.pipeline    Project semantic shape: (259, 128)
-2026-06-15 19:57:31,237  INFO      features.pipeline    Embedding 254 Course nodes …
-2026-06-15 19:57:49,670  INFO      features.embedder  Embedded 254 texts total
-2026-06-15 19:57:49,672  INFO      features.pipeline    Course semantic shape: (254, 128)
-2026-06-15 19:57:49,672  INFO      features.pipeline    Embedding 126 Diploma nodes …
-2026-06-15 19:58:00,118  INFO      features.embedder  Embedded 126 texts total
-2026-06-15 19:58:00,120  INFO      features.pipeline    Diploma semantic shape: (126, 128)
-2026-06-15 19:58:00,120  INFO      features.pipeline  === Building structured features ===
-2026-06-15 19:58:00,122  INFO      features.structured  Structured features for Student: (150, 3)
-2026-06-15 19:58:00,124  INFO      features.structured  Structured features for Job: (491, 4)
-2026-06-15 19:58:00,124  INFO      features.structured  Structured features for Company: (356, 1)
-2026-06-15 19:58:00,126  INFO      features.structured  Structured features for Skill: (1671, 2)
-2026-06-15 19:58:00,126  INFO      features.structured  Structured features for Occupation: (70, 2)
-2026-06-15 19:58:00,126  INFO      features.pipeline  === Concatenating feature buckets ===
-2026-06-15 19:58:00,137  INFO      features.pipeline  Student final features: sem(150, 128) + struct(150, 3) -> (150, 131)
-2026-06-15 19:58:00,142  INFO      features.pipeline  Job final features: sem(491, 128) + struct(491, 4) -> (491, 132)
-2026-06-15 19:58:00,142  INFO      features.pipeline  Company final features: sem(356, 128) + struct(356, 1) -> (356, 129)
-2026-06-15 19:58:00,143  INFO      features.pipeline  Skill final features: sem(1671, 128) + struct(1671, 2) -> (1671, 130)
-2026-06-15 19:58:00,143  INFO      features.pipeline  Occupation final features: sem(70, 128) + struct(70, 2) -> (70, 130)
-2026-06-15 19:58:00,144  INFO      features.pipeline  Project final features: sem(259, 128) + struct(259, 0) -> (259, 128)
-2026-06-15 19:58:00,144  INFO      features.pipeline  Course final features: sem(254, 128) + struct(254, 0) -> (254, 128)
-2026-06-15 19:58:00,144  INFO      features.pipeline  Diploma final features: sem(126, 128) + struct(126, 0) -> (126, 128)
-2026-06-15 19:58:00,145  INFO      __main__  === Building heterogeneous graph ===
-2026-06-15 19:58:00,146  INFO      data.graph_builder  ID maps built for: ['Student', 'Job', 'Company', 'Skill', 'Occupation', 'Project', 'Course', 'Diploma']
-2026-06-15 19:58:00,215  INFO      utils.helpers  ------------------------------------------------------------
-2026-06-15 19:58:00,216  INFO      utils.helpers  GRAPH SUMMARY
-2026-06-15 19:58:00,216  INFO      utils.helpers  ------------------------------------------------------------
-2026-06-15 19:58:00,216  INFO      utils.helpers  Total nodes : 3377
-2026-06-15 19:58:00,216  INFO      utils.helpers  Total edges : 10816
-2026-06-15 19:58:00,216  INFO      utils.helpers  
-2026-06-15 19:58:00,216  INFO      utils.helpers  Node Type           Count    Feat Dim
-2026-06-15 19:58:00,216  INFO      utils.helpers  ---------------  --------  ----------
-2026-06-15 19:58:00,217  INFO      utils.helpers  Student               150         131
-2026-06-15 19:58:00,217  INFO      utils.helpers  Job                   491         132
-2026-06-15 19:58:00,217  INFO      utils.helpers  Company               356         129
-2026-06-15 19:58:00,217  INFO      utils.helpers  Skill                1671         130
-2026-06-15 19:58:00,217  INFO      utils.helpers  Occupation             70         130
-2026-06-15 19:58:00,217  INFO      utils.helpers  Project               259         128
-2026-06-15 19:58:00,218  INFO      utils.helpers  Course                254         128
-2026-06-15 19:58:00,218  INFO      utils.helpers  Diploma               126         128
-2026-06-15 19:58:00,218  INFO      utils.helpers  
-2026-06-15 19:58:00,218  INFO      utils.helpers  Relation Type            Count
-2026-06-15 19:58:00,218  INFO      utils.helpers  --------------------  --------
-2026-06-15 19:58:00,218  INFO      utils.helpers  KNOWS                     1355
-2026-06-15 19:58:00,218  INFO      utils.helpers  REQUIRES                  6824
-2026-06-15 19:58:00,218  INFO      utils.helpers  POSTS                      491
-2026-06-15 19:58:00,219  INFO      utils.helpers  CREATED                    259
-2026-06-15 19:58:00,219  INFO      utils.helpers  BUILT_WITH                 797
-2026-06-15 19:58:00,219  INFO      utils.helpers  COMPLETED                  254
-2026-06-15 19:58:00,219  INFO      utils.helpers  EARNED                     126
-2026-06-15 19:58:00,219  INFO      utils.helpers  COVERS                     472
-2026-06-15 19:58:00,219  INFO      utils.helpers  CERTIFIES                  238
-2026-06-15 19:58:00,219  INFO      utils.helpers  ------------------------------------------------------------
-2026-06-15 19:58:00,219  INFO      __main__  === Constructing HeteroGraphSAGE ===
-2026-06-15 19:58:00,367  INFO      __main__  Model parameters: 1389056
-2026-06-15 19:58:00,367  INFO      __main__  === Splitting edges ===
-2026-06-15 19:58:00,389  INFO      __main__  === Training ===
-2026-06-15 19:58:00,395  INFO      training.trainer  Creating proxy edges: (Student) -> (Skill) -> (Job)
-2026-06-15 19:58:00,423  INFO      training.trainer  Found 3546 proxy edges for ('Student', 'PROXY_KNOWS_REQUIRES', 'Job') with overlap >= 3
-2026-06-15 19:58:00,423  INFO      training.trainer  Split proxy edges for ('Student', 'PROXY_KNOWS_REQUIRES', 'Job'): 2484 train, 531 val, 531 test
-2026-06-15 19:58:00,423  INFO      training.trainer  Starting training for 200 epochs
-2026-06-15 19:58:00,848  INFO      training.trainer  Epoch   1 | loss 0.6937 | val_loss 0.6858 | val_AUC 0.6754
-2026-06-15 19:58:03,326  INFO      training.trainer  Epoch  10 | loss 0.5493 | val_loss 0.5886 | val_AUC 0.7609
-2026-06-15 19:58:05,360  INFO      training.trainer  Epoch  20 | loss 0.4909 | val_loss 0.5730 | val_AUC 0.7645
-2026-06-15 19:58:07,192  INFO      training.trainer  Epoch  30 | loss 0.4733 | val_loss 0.5831 | val_AUC 0.7956
-2026-06-15 19:58:09,317  INFO      training.trainer  Epoch  40 | loss 0.4681 | val_loss 0.5661 | val_AUC 0.8052
-2026-06-15 19:58:11,286  INFO      training.trainer  Epoch  50 | loss 0.4679 | val_loss 0.5453 | val_AUC 0.8133
-2026-06-15 19:58:13,334  INFO      training.trainer  Epoch  60 | loss 0.4611 | val_loss 0.5885 | val_AUC 0.7938
-2026-06-15 19:58:15,181  INFO      training.trainer  Epoch  70 | loss 0.4571 | val_loss 0.5547 | val_AUC 0.8050
-2026-06-15 19:58:17,010  INFO      training.trainer  Epoch  80 | loss 0.4639 | val_loss 0.5578 | val_AUC 0.7711
-2026-06-15 19:58:19,028  INFO      training.trainer  Epoch  90 | loss 0.4500 | val_loss 0.5655 | val_AUC 0.7824
-2026-06-15 19:58:21,022  INFO      training.trainer  Epoch 100 | loss 0.4614 | val_loss 0.5635 | val_AUC 0.7765
-2026-06-15 19:58:22,822  INFO      training.trainer  Epoch 110 | loss 0.4647 | val_loss 0.5479 | val_AUC 0.7838
-2026-06-15 19:58:24,590  INFO      training.trainer  Epoch 120 | loss 0.4627 | val_loss 0.5741 | val_AUC 0.7883
-2026-06-15 19:58:26,366  INFO      training.trainer  Epoch 130 | loss 0.4558 | val_loss 0.5717 | val_AUC 0.7909
-2026-06-15 19:58:28,125  INFO      training.trainer  Epoch 140 | loss 0.4550 | val_loss 0.5686 | val_AUC 0.7964
-2026-06-15 19:58:29,912  INFO      training.trainer  Epoch 150 | loss 0.4674 | val_loss 0.5686 | val_AUC 0.8240
-2026-06-15 19:58:31,824  INFO      training.trainer  Epoch 160 | loss 0.4696 | val_loss 0.5650 | val_AUC 0.8042
-2026-06-15 19:58:33,618  INFO      training.trainer  Epoch 170 | loss 0.4545 | val_loss 0.5664 | val_AUC 0.8030
-2026-06-15 19:58:35,411  INFO      training.trainer  Epoch 180 | loss 0.4587 | val_loss 0.5762 | val_AUC 0.7841
-2026-06-15 19:58:37,198  INFO      training.trainer  Epoch 190 | loss 0.4604 | val_loss 0.5633 | val_AUC 0.7938
-2026-06-15 19:58:39,020  INFO      training.trainer  Epoch 200 | loss 0.4702 | val_loss 0.5654 | val_AUC 0.7804
-2026-06-15 19:58:39,060  INFO      training.trainer  Final Test AUC on PROXY edges: 0.8074
-2026-06-15 19:58:39,061  INFO      __main__  Training finished in 38.7 s | Test AUC: 0.8074
-2026-06-15 19:58:39,062  INFO      __main__  === Extracting final embeddings ===
-2026-06-15 19:58:39,101  INFO      __main__  Embeddings saved -> outputs/embeddings.pkl
-2026-06-15 19:58:39,106  INFO      __main__  Node data saved for recommendation script -> outputs/nodes_data.pkl
-2026-06-15 19:58:39,106  INFO      __main__  === Writing embeddings to Neo4j ===
-2026-06-15 19:58:41,503  INFO      __main__  === Generating plots ===
-2026-06-15 19:58:41,503  INFO      evaluation.visualizer  === Generating evaluation plots ===
-2026-06-15 19:58:42,413  INFO      evaluation.visualizer  Saved -> outputs/plots\training_curves.png
-2026-06-15 19:58:42,563  INFO      evaluation.visualizer  Running t-SNE on 1965 nodes …
-2026-06-15 19:58:47,050  INFO      evaluation.visualizer  Saved -> outputs/plots\tsne_embeddings.png
-2026-06-15 19:58:56,305  INFO      evaluation.visualizer  Running UMAP on 1965 nodes …
-2026-06-15 19:59:11,879  INFO      evaluation.visualizer  Saved -> outputs/plots\umap_embeddings.png
-2026-06-15 19:59:12,158  INFO      evaluation.visualizer  Saved -> outputs/plots\cosine_similarity_boxplot.png
-2026-06-15 19:59:12,453  INFO      evaluation.visualizer  Saved -> outputs/plots\embedding_norms.png
-2026-06-15 19:59:12,662  INFO      evaluation.visualizer  Saved -> outputs/plots\edge_counts.png
-2026-06-15 19:59:12,870  INFO      evaluation.visualizer  Saved -> outputs/plots\feature_dims.png
-2026-06-15 19:59:13,066  INFO      evaluation.visualizer  Saved -> outputs/plots\node_counts.png
-2026-06-15 19:59:13,488  INFO      evaluation.visualizer  Saved -> outputs/plots\type_similarity_heatmap.png
-2026-06-15 19:59:13,491  INFO      evaluation.visualizer  All plots saved to outputs/plots/
-2026-06-15 19:59:13,491  INFO      __main__  ============================================================
-2026-06-15 19:59:13,491  INFO      __main__  PIPELINE COMPLETE
-2026-06-15 19:59:13,491  INFO      __main__    Test AUC       : 0.8074
-2026-06-15 19:59:13,491  INFO      __main__    Best val AUC   : 0.8240
-2026-06-15 19:59:13,492  INFO      __main__    Epochs run     : 200
-2026-06-15 19:59:13,492  INFO      __main__    Model saved    : outputs/best_model.pt
-2026-06-15 19:59:13,492  INFO      __main__    Embeddings     : outputs/embeddings.pkl
-2026-06-15 19:59:13,492  INFO      __main__    Plots          : outputs/plots/
-2026-06-15 19:59:13,492  INFO      __main__  ============================================================
+2026-06-17 21:00:27,014  INFO      __main__  === Loading data from Neo4j ===
+2026-06-17 21:00:27,014  INFO      data.neo4j_loader  Connected to Neo4j at bolt://localhost:7687
+2026-06-17 21:00:27,081  INFO      data.neo4j_loader  Loaded 150 Student nodes
+2026-06-17 21:00:27,095  INFO      data.neo4j_loader  Loaded 245 Job nodes
+2026-06-17 21:00:27,111  INFO      data.neo4j_loader  Loaded 356 Company nodes
+2026-06-17 21:00:27,197  INFO      data.neo4j_loader  Loaded 1671 Skill nodes
+2026-06-17 21:00:27,205  INFO      data.neo4j_loader  Loaded 70 Occupation nodes
+2026-06-17 21:00:27,214  INFO      data.neo4j_loader  Loaded 259 Project nodes
+2026-06-17 21:00:27,225  INFO      data.neo4j_loader  Loaded 254 Course nodes
+2026-06-17 21:00:27,231  INFO      data.neo4j_loader  Loaded 126 Diploma nodes
+2026-06-17 21:00:27,268  INFO      data.neo4j_loader  Loaded 1355 KNOWS edges
+2026-06-17 21:00:27,470  INFO      data.neo4j_loader  Loaded 6824 REQUIRES edges
+2026-06-17 21:00:27,484  INFO      data.neo4j_loader  Loaded 491 POSTS edges
+2026-06-17 21:00:27,495  INFO      data.neo4j_loader  Loaded 259 CREATED edges
+2026-06-17 21:00:27,517  INFO      data.neo4j_loader  Loaded 797 BUILT_WITH edges
+2026-06-17 21:00:27,530  INFO      data.neo4j_loader  Loaded 254 COMPLETED edges
+2026-06-17 21:00:27,538  INFO      data.neo4j_loader  Loaded 126 EARNED edges
+2026-06-17 21:00:27,551  INFO      data.neo4j_loader  Loaded 472 COVERS edges
+2026-06-17 21:00:27,563  INFO      data.neo4j_loader  Loaded 238 CERTIFIES edges
+2026-06-17 21:00:27,563  INFO      __main__  === Building feature tensors ===
+2026-06-17 21:00:27,564  INFO      features.pipeline  Attempting to load feature cache from outputs/feature_cache.pkl
+2026-06-17 21:00:27,582  INFO      features.pipeline  Feature cache is valid and will be used.
+2026-06-17 21:00:27,582  INFO      __main__  === Building heterogeneous graph ===
+2026-06-17 21:00:27,583  INFO      data.graph_builder  ID maps built for: ['Student', 'Job', 'Company', 'Skill', 'Occupation', 'Project', 'Course', 'Diploma']
+2026-06-17 21:00:27,633  INFO      utils.helpers  ------------------------------------------------------------
+2026-06-17 21:00:27,633  INFO      utils.helpers  GRAPH SUMMARY
+2026-06-17 21:00:27,633  INFO      utils.helpers  ------------------------------------------------------------
+2026-06-17 21:00:27,633  INFO      utils.helpers  Total nodes : 3131
+2026-06-17 21:00:27,633  INFO      utils.helpers  Total edges : 10816
+2026-06-17 21:00:27,633  INFO      utils.helpers  
+2026-06-17 21:00:27,633  INFO      utils.helpers  Node Type           Count    Feat Dim
+2026-06-17 21:00:27,634  INFO      utils.helpers  ---------------  --------  ----------
+2026-06-17 21:00:27,634  INFO      utils.helpers  Student               150         131
+2026-06-17 21:00:27,634  INFO      utils.helpers  Job                   245         132
+2026-06-17 21:00:27,634  INFO      utils.helpers  Company               356         129
+2026-06-17 21:00:27,634  INFO      utils.helpers  Skill                1671         130
+2026-06-17 21:00:27,634  INFO      utils.helpers  Occupation             70         130
+2026-06-17 21:00:27,634  INFO      utils.helpers  Project               259         128
+2026-06-17 21:00:27,634  INFO      utils.helpers  Course                254         128
+2026-06-17 21:00:27,634  INFO      utils.helpers  Diploma               126         128
+2026-06-17 21:00:27,635  INFO      utils.helpers  
+2026-06-17 21:00:27,635  INFO      utils.helpers  Relation Type            Count
+2026-06-17 21:00:27,635  INFO      utils.helpers  --------------------  --------
+2026-06-17 21:00:27,635  INFO      utils.helpers  KNOWS                     1355
+2026-06-17 21:00:27,635  INFO      utils.helpers  REQUIRES                  6824
+2026-06-17 21:00:27,635  INFO      utils.helpers  POSTS                      491
+2026-06-17 21:00:27,635  INFO      utils.helpers  CREATED                    259
+2026-06-17 21:00:27,635  INFO      utils.helpers  BUILT_WITH                 797
+2026-06-17 21:00:27,635  INFO      utils.helpers  COMPLETED                  254
+2026-06-17 21:00:27,636  INFO      utils.helpers  EARNED                     126
+2026-06-17 21:00:27,636  INFO      utils.helpers  COVERS                     472
+2026-06-17 21:00:27,636  INFO      utils.helpers  CERTIFIES                  238
+2026-06-17 21:00:27,636  INFO      utils.helpers  ------------------------------------------------------------
+2026-06-17 21:00:27,641  INFO      __main__  PyG graph data saved -> outputs/pyg_graph.pt
+2026-06-17 21:00:27,641  INFO      __main__  === Constructing HeteroGraphSAGE ===
+2026-06-17 21:00:27,722  INFO      __main__  Model parameters: 1389056
+2026-06-17 21:00:27,722  INFO      __main__  === Splitting edges ===
+2026-06-17 21:00:27,740  INFO      __main__  === Training ===
+2026-06-17 21:00:27,744  INFO      training.trainer  Creating proxy edges: (Student) -> (Skill) -> (Job) using top_k=10 per source
+2026-06-17 21:00:27,791  INFO      training.trainer  Found 1459 proxy edges for ('Student', 'PROXY_KNOWS_REQUIRES', 'Job') using top_k selection
+2026-06-17 21:00:27,792  INFO      training.trainer  Split proxy edges for ('Student', 'PROXY_KNOWS_REQUIRES', 'Job'): 1023 train, 218 val, 218 test
+2026-06-17 21:00:27,792  INFO      training.trainer  Starting training for 200 epochs
+2026-06-17 21:00:28,017  INFO      training.trainer  Epoch   1 | loss 0.6941 | val_loss 0.6888 | val_AUC 0.5992
+2026-06-17 21:00:29,219  INFO      training.trainer  Epoch  10 | loss 0.5856 | val_loss 0.6302 | val_AUC 0.7430
+2026-06-17 21:00:30,438  INFO      training.trainer  Epoch  20 | loss 0.5061 | val_loss 0.5787 | val_AUC 0.7670
+2026-06-17 21:00:31,610  INFO      training.trainer  Epoch  30 | loss 0.4615 | val_loss 0.5733 | val_AUC 0.7957
+2026-06-17 21:00:32,968  INFO      training.trainer  Epoch  40 | loss 0.4395 | val_loss 0.5672 | val_AUC 0.8266
+2026-06-17 21:00:34,103  INFO      training.trainer  Epoch  50 | loss 0.4384 | val_loss 0.5463 | val_AUC 0.8009
+2026-06-17 21:00:35,334  INFO      training.trainer  Epoch  60 | loss 0.4248 | val_loss 0.5630 | val_AUC 0.7913
+2026-06-17 21:00:36,460  INFO      training.trainer  Epoch  70 | loss 0.4313 | val_loss 0.5596 | val_AUC 0.8074
+2026-06-17 21:00:37,592  INFO      training.trainer  Epoch  80 | loss 0.4390 | val_loss 0.5532 | val_AUC 0.8058
+2026-06-17 21:00:38,648  INFO      training.trainer  Epoch  90 | loss 0.4219 | val_loss 0.5678 | val_AUC 0.8204
+2026-06-17 21:00:39,702  INFO      training.trainer  Epoch 100 | loss 0.4341 | val_loss 0.5453 | val_AUC 0.8278
+2026-06-17 21:00:40,781  INFO      training.trainer  Epoch 110 | loss 0.4226 | val_loss 0.5359 | val_AUC 0.8031
+2026-06-17 21:00:41,524  INFO      training.trainer  Early stopping at epoch 117
+2026-06-17 21:00:41,553  INFO      training.trainer  Final Test AUC on PROXY edges: 0.7983
+2026-06-17 21:00:41,554  INFO      __main__  Training finished in 13.8 s | Test AUC: 0.7983
+2026-06-17 21:00:41,554  INFO      __main__  === Extracting final embeddings ===
+2026-06-17 21:00:41,581  INFO      __main__  Embeddings saved -> outputs/embeddings.pkl
+2026-06-17 21:00:41,585  INFO      __main__  Node data saved for recommendation script -> outputs/nodes_data.pkl
+2026-06-17 21:00:41,585  INFO      __main__  === Writing embeddings to Neo4j ===
+2026-06-17 21:00:44,012  INFO      __main__  === Generating plots ===
+2026-06-17 21:00:44,012  INFO      evaluation.visualizer  === Generating evaluation plots ===
+2026-06-17 21:00:44,827  INFO      evaluation.visualizer  Saved -> outputs/plots\training_curves.png
+2026-06-17 21:00:44,944  INFO      evaluation.visualizer  Running t-SNE on 1835 nodes …
+2026-06-17 21:00:49,868  INFO      evaluation.visualizer  Saved -> outputs/plots\tsne_embeddings.png
+2026-06-17 21:00:59,469  INFO      evaluation.visualizer  Running UMAP on 1835 nodes …
+2026-06-17 21:01:14,078  INFO      evaluation.visualizer  Saved -> outputs/plots\umap_embeddings.png
+2026-06-17 21:01:14,330  INFO      evaluation.visualizer  Saved -> outputs/plots\cosine_similarity_boxplot.png
+2026-06-17 21:01:14,570  INFO      evaluation.visualizer  Saved -> outputs/plots\embedding_norms.png
+2026-06-17 21:01:14,766  INFO      evaluation.visualizer  Saved -> outputs/plots\edge_counts.png
+2026-06-17 21:01:14,949  INFO      evaluation.visualizer  Saved -> outputs/plots\feature_dims.png
+2026-06-17 21:01:15,141  INFO      evaluation.visualizer  Saved -> outputs/plots\node_counts.png
+2026-06-17 21:01:15,530  INFO      evaluation.visualizer  Saved -> outputs/plots\type_similarity_heatmap.png
+2026-06-17 21:01:15,532  INFO      evaluation.visualizer  All plots saved to outputs/plots/
+2026-06-17 21:01:15,532  INFO      __main__  ============================================================
+2026-06-17 21:01:15,533  INFO      __main__  PIPELINE COMPLETE
+2026-06-17 21:01:15,533  INFO      __main__    Test AUC       : 0.7983
+2026-06-17 21:01:15,533  INFO      __main__    Best val AUC   : 0.8532
+2026-06-17 21:01:15,533  INFO      __main__    Epochs run     : 117
+2026-06-17 21:01:15,534  INFO      __main__    Model saved    : outputs/best_model.pt
+2026-06-17 21:01:15,534  INFO      __main__    Embeddings     : outputs/embeddings.pkl
+2026-06-17 21:01:15,534  INFO      __main__    Plots          : outputs/plots/
+2026-06-17 21:01:15,534  INFO      __main__  ============================================================

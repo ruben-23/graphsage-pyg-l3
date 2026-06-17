@@ -39,16 +39,21 @@ def create_proxy_edges(
     dst_type: str,
     src_rel: tuple,
     dst_rel: tuple,
-    threshold: int = 3,
+    top_k: int = 10,
 ) -> dict:
     """
     Creates proxy edges between src_type and dst_type based on shared neighbors
-    of via_type, using sparse matrix multiplication.
+    of via_type. Instead of a raw overlap threshold, this implementation finds
+    the top_k dst nodes for each src node based on a normalized overlap score.
+
+    The overlap score is normalized by the number of connections the source node has,
+    e.g., overlap_ratio = shared_skills / student_skill_count.
+
     e.g., (Student)-[KNOWS]->(Skill)<-[REQUIRES]-(Job)
     """
     log.info(
-        "Creating proxy edges: (%s) -> (%s) -> (%s)",
-        src_type, via_type, dst_type
+        "Creating proxy edges: (%s) -> (%s) -> (%s) using top_k=%d per source",
+        src_type, via_type, dst_type, top_k
     )
 
     if src_rel not in data.edge_types or dst_rel not in data.edge_types:
@@ -59,21 +64,65 @@ def create_proxy_edges(
     src_via_ei = data[src_rel].edge_index
     dst_via_ei = data[dst_rel].edge_index
 
+    # Adjacency matrix for source-via (e.g., Student-KNOWS-Skill)
     adj_src_via = torch.sparse_coo_tensor(
         indices=src_via_ei, values=torch.ones(src_via_ei.size(1)), size=(num_src, num_via)
     ).coalesce()
+
+    # Adjacency matrix for destination-via (e.g., Job-REQUIRES-Skill)
     adj_dst_via = torch.sparse_coo_tensor(
         indices=dst_via_ei, values=torch.ones(dst_via_ei.size(1)), size=(num_dst, num_via)
     ).coalesce()
 
+    # Overlap matrix: (num_src, num_dst)
+    # Each entry (i, j) is the number of shared 'via' nodes.
     overlap_matrix = torch.sparse.mm(adj_src_via, adj_dst_via.T).coalesce()
-    mask = overlap_matrix.values() >= threshold
-    proxy_edge_index = overlap_matrix.indices()[:, mask]
+
+    # Calculate normalization factor for each source node (e.g., number of skills per student)
+    src_degrees = adj_src_via.sum(dim=1).to_dense()
+    # Avoid division by zero for source nodes with no 'via' connections
+    src_degrees[src_degrees == 0] = 1.0
+
+    # --- Top-K selection per source node (memory-efficient approach) ---
+    all_proxy_edges = []
+    # Convert to CSR for efficient row slicing
+    overlap_csr = overlap_matrix.to_sparse_csr()
+
+    for i in range(num_src):
+        # Get row for source node i
+        start, end = overlap_csr.crow_indices()[i], overlap_csr.crow_indices()[i + 1]
+        if start == end:
+            continue  # No connections for this source node
+
+        col_indices = overlap_csr.col_indices()[start:end]
+        values = overlap_csr.values()[start:end]
+
+        # Normalize scores for this source node
+        normalized_scores = values / src_degrees[i]
+
+        # Get top_k destination nodes
+        num_to_take = min(top_k, len(normalized_scores))
+        if num_to_take == 0:
+            continue
+
+        _, top_indices_in_row = torch.topk(normalized_scores, k=num_to_take)
+        top_dst_indices = col_indices[top_indices_in_row]
+
+        # Create edges for this source node
+        src_indices = torch.full_like(top_dst_indices, fill_value=i)
+        edges_for_src = torch.stack([src_indices, top_dst_indices])
+        all_proxy_edges.append(edges_for_src)
+
+    if all_proxy_edges:
+        proxy_edge_index = torch.cat(all_proxy_edges, dim=1)
+    else:
+        # Ensure tensor is on the correct device even when empty
+        proxy_edge_index = torch.empty((2, 0), dtype=torch.long, device=data.device)
 
     proxy_triple = (src_type, f"PROXY_{src_rel[1]}_{dst_rel[1]}", dst_type)
     log.info(
-        "Found %d proxy edges for %s with overlap >= %d",
-        proxy_edge_index.size(1), proxy_triple, threshold
+        "Found %d proxy edges for %s using top_k selection",
+        proxy_edge_index.size(1), proxy_triple
     )
     return {proxy_triple: proxy_edge_index} if proxy_edge_index.size(1) > 0 else {}
 
@@ -390,7 +439,9 @@ class Trainer:
             dst_type="Job",
             src_rel=("Student", "KNOWS", "Skill"),
             dst_rel=("Job", "REQUIRES", "Skill"),
-            threshold=3,  # Students and Jobs must share at least 3 skills
+            # threshold=3,  # Students and Jobs must share at least 3 skills
+            top_k=10 # For each student, find top 10 jobs by normalized skill overlap
+        
         )
         proxy_pos_edges = {k: v.to(self.device) for k, v in proxy_pos_edges.items()}
 
