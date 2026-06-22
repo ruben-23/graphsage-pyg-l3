@@ -537,34 +537,42 @@ class Trainer:
 
     @torch.no_grad()
     def _val_loss(self, data: HeteroData, val_pos: Dict) -> float:
+        # self.model.eval()
+        # z = self.model(data.x_dict, data.edge_index_dict)
+        # # Since the training loss is BPR, we use a standard BCE loss for
+        # # validation on the held-out *real* edges for consistency with AUC.
+        # total_loss = 0.0
+        # count = 0
+        # for triple, pos_ei in val_pos.items():
+        #     src_type, _, dst_type = triple
+        #     if src_type not in z or dst_type not in z:
+        #         continue
+
+        #     z_src, z_dst = z[src_type], z[dst_type]
+        #     n_src, n_dst = z_src.size(0), z_dst.size(0)
+        #     s_idx, d_idx = pos_ei[0], pos_ei[1]
+        #     if s_idx.max() >= n_src or d_idx.max() >= n_dst:
+        #         continue
+
+        #     pos_score = self.model.decode(z_src[s_idx], z_dst[d_idx])
+        #     neg_s = torch.randint(0, n_src, (len(s_idx),), device=pos_ei.device)
+        #     neg_d = torch.randint(0, n_dst, (len(s_idx),), device=pos_ei.device)
+        #     neg_score = self.model.decode(z_src[neg_s], z_dst[neg_d])
+
+        #     scores = torch.cat([pos_score, neg_score])
+        #     labels = torch.cat([torch.ones_like(pos_score), torch.zeros_like(neg_score)])
+        #     loss = F.binary_cross_entropy_with_logits(scores, labels)
+        #     total_loss += loss.item()
+        #     count += 1
+        # return total_loss / max(count, 1)
         self.model.eval()
         z = self.model(data.x_dict, data.edge_index_dict)
-        # Since the training loss is BPR, we use a standard BCE loss for
-        # validation on the held-out *real* edges for consistency with AUC.
-        total_loss = 0.0
-        count = 0
-        for triple, pos_ei in val_pos.items():
-            src_type, _, dst_type = triple
-            if src_type not in z or dst_type not in z:
-                continue
-
-            z_src, z_dst = z[src_type], z[dst_type]
-            n_src, n_dst = z_src.size(0), z_dst.size(0)
-            s_idx, d_idx = pos_ei[0], pos_ei[1]
-            if s_idx.max() >= n_src or d_idx.max() >= n_dst:
-                continue
-
-            pos_score = self.model.decode(z_src[s_idx], z_dst[d_idx])
-            neg_s = torch.randint(0, n_src, (len(s_idx),), device=pos_ei.device)
-            neg_d = torch.randint(0, n_dst, (len(s_idx),), device=pos_ei.device)
-            neg_score = self.model.decode(z_src[neg_s], z_dst[neg_d])
-
-            scores = torch.cat([pos_score, neg_score])
-            labels = torch.cat([torch.ones_like(pos_score), torch.zeros_like(neg_score)])
-            loss = F.binary_cross_entropy_with_logits(scores, labels)
-            total_loss += loss.item()
-            count += 1
-        return total_loss / max(count, 1)
+        
+        # Reuse your existing BPR loss function
+        # bpr_loss returns a 0-d tensor, so we call .item() to extract the float
+        val_loss_tensor = bpr_loss(self.model, z, val_pos)
+        
+        return val_loss_tensor.item()
 
     @torch.no_grad()
     def get_embeddings(

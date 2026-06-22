@@ -57,7 +57,7 @@ class TrainingConfig:
     val_ratio:     float = 0.15
     test_ratio:    float = 0.15
     batch_size:    int   = 512
-    num_neighbors: List[int] = field(default_factory=lambda: [5, 3])
+    num_neighbors: List[int] = field(default_factory=lambda: [8, 5])
 
     # ── UPDATED: Asymmetric Neighborhood Sampling ──
     # num_neighbors: Union[List[int], Dict[Tuple[str, str, str], List[int]]] = field(

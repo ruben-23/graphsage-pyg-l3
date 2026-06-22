@@ -115,7 +115,8 @@ class HeteroGraphSAGE(nn.Module):
 
         # 3. Final projection to output dimension and L2-normalization
         return {
-            ntype: F.normalize(self.head[ntype](h_n), p=2, dim=-1)
+            # ntype: F.normalize(self.head[ntype](h_n), p=2, dim=-1)
+            ntype: self.head[ntype](h_n)
             for ntype, h_n in h_dict.items()
         }
 
