@@ -347,6 +347,64 @@ def bpr_loss(
     return total_loss / max(count, 1)
 
 
+def bpr_loss_hard_negatives(
+    model,
+    z_dict: Dict[str, torch.Tensor],
+    proxy_pos_edges: Dict[Tuple[str, str, str], torch.Tensor],
+    num_neg_samples: int = 5,
+) -> torch.Tensor:
+    """
+    Computes the Bayesian Personalized Ranking (BPR) loss with hard negative mining.
+    For each positive pair, it samples multiple negative candidates and uses the
+    one with the highest score (the "hardest" negative) for the loss calculation.
+    """
+    total_loss = torch.tensor(0.0, device=next(iter(z_dict.values())).device)
+    count = 0
+
+    for triple, pos_edge_index in proxy_pos_edges.items():
+        src_type, _, dst_type = triple
+        if src_type not in z_dict or dst_type not in z_dict:
+            continue
+
+        z_src = z_dict[src_type]
+        z_dst = z_dict[dst_type]
+        num_dst_nodes = z_dst.size(0)
+
+        if num_dst_nodes == 0:
+            continue
+
+        src_indices = pos_edge_index[0]
+        pos_dst_indices = pos_edge_index[1]
+        num_pos_edges = pos_edge_index.size(1)
+
+        # 1. Score the positive edges
+        pos_scores = model.decode(z_src[src_indices], z_dst[pos_dst_indices])
+
+        # 2. Hard Negative Mining
+        # For each positive edge, sample K negative destination candidates
+        neg_dst_candidates = torch.randint(
+            0, num_dst_nodes, (num_pos_edges, num_neg_samples), device=z_dst.device
+        )
+        src_indices_expanded = src_indices.unsqueeze(1).expand(-1, num_neg_samples)
+
+        # Get embeddings for all candidates and score them
+        z_src_expanded = z_src[src_indices_expanded.flatten()]
+        z_dst_candidates_emb = z_dst[neg_dst_candidates.flatten()]
+        candidate_scores_flat = model.decode(z_src_expanded, z_dst_candidates_emb)
+        candidate_scores_matrix = candidate_scores_flat.view(num_pos_edges, num_neg_samples)
+
+        # Find the score of the hardest negative for each positive edge
+        hard_neg_scores, _ = candidate_scores_matrix.max(dim=1)
+
+        # 3. Calculate BPR loss using the hard negatives
+        loss = F.logsigmoid(pos_scores - hard_neg_scores).neg().mean()
+
+        total_loss += loss
+        count += 1
+
+    return total_loss / max(count, 1)
+
+
 # ── AUC helper ────────────────────────────────────────────────────────────────
 
 @torch.no_grad()
@@ -484,7 +542,9 @@ class Trainer:
 
             # The training objective is now BPR loss on the *training split* of proxy edges
             if proxy_train_edges:
-                loss = bpr_loss(self.model, z_dict, proxy_train_edges)
+                loss = bpr_loss_hard_negatives(
+                    self.model, z_dict, proxy_train_edges, self.cfg.num_hard_neg_samples
+                )
                 loss.backward()
                 torch.nn.utils.clip_grad_norm_(self.model.parameters(), 1.0)
                 self.optimizer.step()
@@ -568,9 +628,10 @@ class Trainer:
         self.model.eval()
         z = self.model(data.x_dict, data.edge_index_dict)
         
-        # Reuse your existing BPR loss function
-        # bpr_loss returns a 0-d tensor, so we call .item() to extract the float
-        val_loss_tensor = bpr_loss(self.model, z, val_pos)
+        # Use the hard negative BPR loss for validation for consistency
+        val_loss_tensor = bpr_loss_hard_negatives(
+            self.model, z, val_pos, self.cfg.num_hard_neg_samples
+        )
         
         return val_loss_tensor.item()
 

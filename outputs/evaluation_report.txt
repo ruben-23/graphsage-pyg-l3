@@ -4,888 +4,987 @@ A job is 'relevant' if it shares >= 3 skills with the student.
 Results are sorted by F1-Score, then Precision, then Recall.
 ================================================================================
 
-Student: Roxana Isac (ID: 55)
-  - F1-Score:    0.5926
-  - Precision@10: 0.8000
-  - Recall@10:    0.4706  (8 hits / 17 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 8
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 15)
-    - "Intermediate Software Developer" (ID: 11)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+Student: Bogdan Mihai (ID: 36)
+  - F1-Score:    0.6923
+  - Precision@10: 0.9000
+  - Recall@10:    0.5625  (9 hits / 16 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 9
+    - "C++ Developer" (ID: 19)
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Junior Python Engineer" (ID: 39)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
+    - "Network Software Development Engineer, High Speed Network" (ID: 70)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Eugen Ciorba (ID: 75)
-  - F1-Score:    0.5217
+Student: Adrian Maxim (ID: 104)
+  - F1-Score:    0.6923
+  - Precision@10: 0.9000
+  - Recall@10:    0.5625  (9 hits / 16 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 9
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Victor Cojanu (ID: 53)
+  - F1-Score:    0.6667
+  - Precision@10: 0.8000
+  - Recall@10:    0.5714  (8 hits / 14 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 8
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Mihai Breban (ID: 64)
+  - F1-Score:    0.6667
+  - Precision@10: 0.8000
+  - Recall@10:    0.5714  (8 hits / 14 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 8
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Liviu Grigoriu (ID: 74)
+  - F1-Score:    0.6667
+  - Precision@10: 0.8000
+  - Recall@10:    0.5714  (8 hits / 14 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 8
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Octavian Aldea (ID: 26)
+  - F1-Score:    0.6316
   - Precision@10: 0.6000
-  - Recall@10:    0.4615  (6 hits / 13 total relevant jobs)
+  - Recall@10:    0.6667  (6 hits / 9 total relevant jobs)
   - Relevant Jobs Found in Top 10: 6
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Gina Iftene (ID: 105)
-  - F1-Score:    0.5217
-  - Precision@10: 0.6000
-  - Recall@10:    0.4615  (6 hits / 13 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 6
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
+Student: Denisa Ganea (ID: 94)
+  - F1-Score:    0.6154
+  - Precision@10: 0.8000
+  - Recall@10:    0.5000  (8 hits / 16 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 8
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Valentina Grecu (ID: 76)
+Student: Laura Cocora (ID: 82)
+  - F1-Score:    0.6087
+  - Precision@10: 0.7000
+  - Recall@10:    0.5385  (7 hits / 13 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Paul Banica (ID: 51)
+  - F1-Score:    0.5833
+  - Precision@10: 0.7000
+  - Recall@10:    0.5000  (7 hits / 14 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Robert Dumitru (ID: 72)
+  - F1-Score:    0.5600
+  - Precision@10: 0.7000
+  - Recall@10:    0.4667  (7 hits / 15 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Viviana Breban (ID: 27)
+  - F1-Score:    0.5556
+  - Precision@10: 0.5000
+  - Recall@10:    0.6250  (5 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 5
+    - "Front End Engineer - UI / UX" (ID: 148)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Software Engineer" (ID: 54)
+----------------------------------------
+Student: George Fodor (ID: 103)
+  - F1-Score:    0.5556
+  - Precision@10: 0.5000
+  - Recall@10:    0.6250  (5 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 5
+    - "Front End Engineer - UI / UX" (ID: 148)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Software Engineer" (ID: 54)
+----------------------------------------
+Student: Valentina Grecu (ID: 81)
+  - F1-Score:    0.5517
+  - Precision@10: 0.8000
+  - Recall@10:    0.4211  (8 hits / 19 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 8
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Entry Level Backend Developer" (ID: 196)
+    - "Full Stack Developer" (ID: 1)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Daniel Chirita (ID: 18)
+  - F1-Score:    0.5263
+  - Precision@10: 0.5000
+  - Recall@10:    0.5556  (5 hits / 9 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 5
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Valentin Moldovan (ID: 112)
   - F1-Score:    0.5185
   - Precision@10: 0.7000
   - Recall@10:    0.4118  (7 hits / 17 total relevant jobs)
   - Relevant Jobs Found in Top 10: 7
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 1)
-    - "Junior Developer" (ID: 183)
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Junior Python Engineer" (ID: 39)
-    - "Junior Software Developer" (ID: 219)
-    - "Software Developer, Associate" (ID: 14)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Bogdan Ivanescu (ID: 45)
-  - F1-Score:    0.4848
-  - Precision@10: 0.8000
-  - Recall@10:    0.3478  (8 hits / 23 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 8
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-----------------------------------------
-Student: Liviu Ivan (ID: 71)
-  - F1-Score:    0.4516
+Student: Roxana Isac (ID: 60)
+  - F1-Score:    0.4828
   - Precision@10: 0.7000
-  - Recall@10:    0.3333  (7 hits / 21 total relevant jobs)
+  - Recall@10:    0.3684  (7 hits / 19 total relevant jobs)
   - Relevant Jobs Found in Top 10: 7
-    - "AI Engineer" (ID: 104)
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Full Stack Developer" (ID: 15)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
+----------------------------------------
+Student: Ana Iancu (ID: 91)
+  - F1-Score:    0.4828
+  - Precision@10: 0.7000
+  - Recall@10:    0.3684  (7 hits / 19 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
     - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Data Engineer and Application Developer" (ID: 93)
+    - "Data Engineer and Application Developer" (ID: 101)
     - "Full Stack Developer" (ID: 1)
-    - "Junior AI Developer" (ID: 190)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
     - "Junior Python Engineer" (ID: 39)
     - "Software Developer, Associate" (ID: 14)
 ----------------------------------------
-Student: Florin Cocora (ID: 74)
-  - F1-Score:    0.4103
+Student: Stefan Blaga (ID: 101)
+  - F1-Score:    0.4828
+  - Precision@10: 0.7000
+  - Recall@10:    0.3684  (7 hits / 19 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Entry Level Backend Developer" (ID: 196)
+    - "Full Stack Developer" (ID: 1)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Liviu Ivan (ID: 76)
+  - F1-Score:    0.4444
   - Precision@10: 0.8000
-  - Recall@10:    0.2759  (8 hits / 29 total relevant jobs)
+  - Recall@10:    0.3077  (8 hits / 26 total relevant jobs)
   - Relevant Jobs Found in Top 10: 8
-    - "AI Engineer" (ID: 104)
+    - "AI Engineer" (ID: 123)
     - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Data Engineer and Application Developer" (ID: 93)
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Entry Level Backend Developer" (ID: 196)
+    - "Full Stack Developer" (ID: 1)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: George Luca (ID: 90)
+  - F1-Score:    0.4211
+  - Precision@10: 0.4000
+  - Recall@10:    0.4444  (4 hits / 9 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Nadia Apostol (ID: 20)
+  - F1-Score:    0.4118
+  - Precision@10: 0.7000
+  - Recall@10:    0.2917  (7 hits / 24 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "AI Engineer" (ID: 123)
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "Entry Level Backend Developer" (ID: 196)
+    - "Full Stack Developer" (ID: 1)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Marian Beldean (ID: 52)
+  - F1-Score:    0.4000
+  - Precision@10: 0.4000
+  - Recall@10:    0.4000  (4 hits / 10 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Software Engineer" (ID: 54)
+----------------------------------------
+Student: Nicolae Banceanu (ID: 73)
+  - F1-Score:    0.4000
+  - Precision@10: 0.4000
+  - Recall@10:    0.4000  (4 hits / 10 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Software Engineer" (ID: 54)
+----------------------------------------
+Student: Victor Iancu (ID: 93)
+  - F1-Score:    0.4000
+  - Precision@10: 0.4000
+  - Recall@10:    0.4000  (4 hits / 10 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Software Engineer" (ID: 54)
+----------------------------------------
+Student: Florin Cocora (ID: 79)
+  - F1-Score:    0.3902
+  - Precision@10: 0.8000
+  - Recall@10:    0.2581  (8 hits / 31 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 8
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Entry Level Backend Developer" (ID: 196)
     - "Full Stack Developer" (ID: 1)
     - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Python Engineer" (ID: 39)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-----------------------------------------
-Student: Sandra Farcas (ID: 25)
-  - F1-Score:    0.4000
-  - Precision@10: 0.5000
-  - Recall@10:    0.3333  (5 hits / 15 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
     - "Junior Python Engineer" (ID: 39)
 ----------------------------------------
-Student: Zoe Isac (ID: 95)
-  - F1-Score:    0.3810
-  - Precision@10: 0.8000
-  - Recall@10:    0.2500  (8 hits / 32 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 8
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-----------------------------------------
-Student: Romulus Moraru (ID: 64)
+Student: Marian Moraru (ID: 50)
   - F1-Score:    0.3750
   - Precision@10: 0.3000
   - Recall@10:    0.5000  (3 hits / 6 total relevant jobs)
   - Relevant Jobs Found in Top 10: 3
-    - "AI Engineer" (ID: 104)
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Software engineer with AIOT skills" (ID: 72)
-----------------------------------------
-Student: Ana Iancu (ID: 86)
-  - F1-Score:    0.3704
-  - Precision@10: 0.5000
-  - Recall@10:    0.2941  (5 hits / 17 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Data Engineer and Application Developer" (ID: 93)
+    - "Entry Level Backend Developer" (ID: 196)
     - "Full Stack Developer" (ID: 1)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
+    - "Full Stack Developer" (ID: 15)
 ----------------------------------------
-Student: Rodica Mihalache (ID: 11)
+Student: Romulus Moraru (ID: 69)
+  - F1-Score:    0.3750
+  - Precision@10: 0.3000
+  - Recall@10:    0.5000  (3 hits / 6 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 3
+    - "AI Engineer" (ID: 123)
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "Entry Level Backend Developer" (ID: 196)
+----------------------------------------
+Student: Alexandru Luca (ID: 96)
+  - F1-Score:    0.3750
+  - Precision@10: 0.3000
+  - Recall@10:    0.5000  (3 hits / 6 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 3
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Entry Level Backend Developer" (ID: 196)
+----------------------------------------
+Student: Marina Farcas (ID: 16)
   - F1-Score:    0.3636
   - Precision@10: 1.0000
   - Recall@10:    0.2222  (10 hits / 45 total relevant jobs)
   - Relevant Jobs Found in Top 10: 10
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "Intermediate Software Developer" (ID: 11)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-----------------------------------------
-Student: Viviana Breban (ID: 24)
-  - F1-Score:    0.3529
-  - Precision@10: 0.3000
-  - Recall@10:    0.4286  (3 hits / 7 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "AI Full Stack Developer" (ID: 191)
-    - "Full Stack Developer" (ID: 15)
-    - "Junior Developer" (ID: 183)
-----------------------------------------
-Student: Roxana Gavan (ID: 93)
-  - F1-Score:    0.3529
-  - Precision@10: 0.3000
-  - Recall@10:    0.4286  (3 hits / 7 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
+    - "C++ Developer" (ID: 19)
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Embedded Software Engineer" (ID: 106)
     - "Embedded Software Engineer" (ID: 75)
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: George Fodor (ID: 98)
-  - F1-Score:    0.3529
-  - Precision@10: 0.3000
-  - Recall@10:    0.4286  (3 hits / 7 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "AI Full Stack Developer" (ID: 191)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Full Stack Developer" (ID: 15)
-    - "Junior Developer" (ID: 183)
-----------------------------------------
-Student: Viviana Damian (ID: 28)
-  - F1-Score:    0.3500
-  - Precision@10: 0.7000
-  - Recall@10:    0.2333  (7 hits / 30 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 7
-    - "AI Full Stack Developer" (ID: 191)
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+    - "Junior Developer" (ID: 118)
     - "Junior Python Engineer" (ID: 39)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Horatiu Galan (ID: 102)
-  - F1-Score:    0.3500
-  - Precision@10: 0.7000
-  - Recall@10:    0.2333  (7 hits / 30 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 7
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Nadia Apostol (ID: 17)
-  - F1-Score:    0.3448
-  - Precision@10: 0.5000
-  - Recall@10:    0.2632  (5 hits / 19 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "AI Engineer" (ID: 104)
+Student: Sonia Cocora (ID: 105)
+  - F1-Score:    0.3429
+  - Precision@10: 0.6000
+  - Recall@10:    0.2400  (6 hits / 25 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 6
     - "AI Fullstack Software Engineer-Intern" (ID: 76)
     - "Full Stack Developer" (ID: 1)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
     - "Junior Python Engineer" (ID: 39)
     - "Software Developer, Associate" (ID: 14)
 ----------------------------------------
-Student: Denisa Ganea (ID: 89)
+Student: Andrei Mihalache (ID: 7)
   - F1-Score:    0.3333
+  - Precision@10: 0.3000
+  - Recall@10:    0.3750  (3 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 3
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Entry Level Backend Developer" (ID: 196)
+    - "Full Stack Developer" (ID: 1)
+----------------------------------------
+Student: Toma Dascalu (ID: 34)
+  - F1-Score:    0.3333
+  - Precision@10: 0.3000
+  - Recall@10:    0.3750  (3 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 3
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Roxana Gavan (ID: 98)
+  - F1-Score:    0.3333
+  - Precision@10: 0.3000
+  - Recall@10:    0.3750  (3 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 3
+    - "Embedded Software Engineer" (ID: 75)
+    - "Software Engineer" (ID: 129)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Delia Iordache (ID: 54)
+  - F1-Score:    0.3200
   - Precision@10: 0.4000
-  - Recall@10:    0.2857  (4 hits / 14 total relevant jobs)
+  - Recall@10:    0.2667  (4 hits / 15 total relevant jobs)
   - Relevant Jobs Found in Top 10: 4
-    - "AI Software Developer" (ID: 176)
+    - "Embedded Software Engineer" (ID: 106)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Intermediate Software Developer" (ID: 11)
-    - "Junior Developer" (ID: 183)
     - "Junior Python Engineer" (ID: 39)
 ----------------------------------------
-Student: Nicolae Macovei (ID: 54)
-  - F1-Score:    0.3333
-  - Precision@10: 0.3000
-  - Recall@10:    0.3750  (3 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior AI Developer" (ID: 190)
-----------------------------------------
-Student: Gabriel Ionescu (ID: 84)
-  - F1-Score:    0.3333
-  - Precision@10: 0.3000
-  - Recall@10:    0.3750  (3 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "AI Engineer" (ID: 104)
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-----------------------------------------
-Student: George Luca (ID: 85)
-  - F1-Score:    0.3333
-  - Precision@10: 0.3000
-  - Recall@10:    0.3750  (3 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "Full Stack Developer" (ID: 15)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Alina Chiruta (ID: 21)
-  - F1-Score:    0.3175
-  - Precision@10: 1.0000
-  - Recall@10:    0.1887  (10 hits / 53 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 10
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
+Student: Eduard Draghici (ID: 38)
+  - F1-Score:    0.3182
+  - Precision@10: 0.7000
+  - Recall@10:    0.2059  (7 hits / 34 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Full Stack Developer" (ID: 1)
     - "Full Stack Developer" (ID: 15)
     - "Intermediate Software Developer" (ID: 11)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Ana Guran (ID: 84)
+  - F1-Score:    0.3182
+  - Precision@10: 0.7000
+  - Recall@10:    0.2059  (7 hits / 34 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Zoe Isac (ID: 100)
+  - F1-Score:    0.3182
+  - Precision@10: 0.7000
+  - Recall@10:    0.2059  (7 hits / 34 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
     - "Junior Python Engineer" (ID: 39)
     - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
 ----------------------------------------
-Student: Nicolae Banceanu (ID: 68)
-  - F1-Score:    0.3158
-  - Precision@10: 0.3000
-  - Recall@10:    0.3333  (3 hits / 9 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "AI Full Stack Developer" (ID: 191)
+Student: Ruxandra Ganea (ID: 114)
+  - F1-Score:    0.3182
+  - Precision@10: 0.7000
+  - Recall@10:    0.2059  (7 hits / 34 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Full Stack Developer" (ID: 1)
     - "Full Stack Developer" (ID: 15)
-    - "Junior Developer" (ID: 183)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Software Developer, Associate" (ID: 14)
 ----------------------------------------
-Student: Ruxandra Balint (ID: 65)
+Student: Rodica Mihalache (ID: 14)
+  - F1-Score:    0.3103
+  - Precision@10: 0.9000
+  - Recall@10:    0.1875  (9 hits / 48 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 9
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Sandra Farcas (ID: 28)
+  - F1-Score:    0.3077
+  - Precision@10: 0.4000
+  - Recall@10:    0.2500  (4 hits / 16 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Razvan Popa (ID: 45)
+  - F1-Score:    0.3077
+  - Precision@10: 0.2000
+  - Recall@10:    0.6667  (2 hits / 3 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 2
+    - "C/C++ Software Engineer II - Comms" (ID: 82)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+----------------------------------------
+Student: Alina Chiruta (ID: 24)
   - F1-Score:    0.3030
   - Precision@10: 1.0000
   - Recall@10:    0.1786  (10 hits / 56 total relevant jobs)
   - Relevant Jobs Found in Top 10: 10
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Full Stack Developer" (ID: 1)
     - "Full Stack Developer" (ID: 15)
     - "Intermediate Software Developer" (ID: 11)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
     - "Junior Python Engineer" (ID: 39)
     - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-----------------------------------------
-Student: Sonia Cocora (ID: 100)
-  - F1-Score:    0.3030
-  - Precision@10: 0.5000
-  - Recall@10:    0.2174  (5 hits / 23 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Full Stack Developer" (ID: 1)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-    - "Software Developer, Associate" (ID: 14)
-----------------------------------------
-Student: Livia Burlacu (ID: 18)
-  - F1-Score:    0.3000
-  - Precision@10: 0.6000
-  - Recall@10:    0.2000  (6 hits / 30 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 6
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Stefan Blaga (ID: 96)
-  - F1-Score:    0.2963
-  - Precision@10: 0.4000
-  - Recall@10:    0.2353  (4 hits / 17 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 4
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 1)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Claudia Hutu (ID: 22)
-  - F1-Score:    0.2927
-  - Precision@10: 0.6000
-  - Recall@10:    0.1935  (6 hits / 31 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 6
-    - "AI Full Stack Developer" (ID: 191)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
 ----------------------------------------
 Student: Marius Ardelean (ID: 5)
   - F1-Score:    0.2857
   - Precision@10: 0.2000
   - Recall@10:    0.5000  (2 hits / 4 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "Data Engineer and Application Developer" (ID: 93)
+    - "Data Engineer and Application Developer" (ID: 101)
     - "Full Stack Developer" (ID: 15)
 ----------------------------------------
-Student: Simona Banceanu (ID: 44)
+Student: Tudor Breban (ID: 55)
   - F1-Score:    0.2857
   - Precision@10: 0.2000
   - Recall@10:    0.5000  (2 hits / 4 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "AI Engineer" (ID: 104)
+    - "AI Engineer" (ID: 123)
     - "AI Fullstack Software Engineer-Intern" (ID: 76)
 ----------------------------------------
-Student: Tudor Breban (ID: 51)
+Student: Bogdan Munteanu (ID: 121)
   - F1-Score:    0.2857
   - Precision@10: 0.2000
   - Recall@10:    0.5000  (2 hits / 4 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "AI Engineer" (ID: 104)
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-----------------------------------------
-Student: Bogdan Munteanu (ID: 116)
-  - F1-Score:    0.2857
-  - Precision@10: 0.2000
-  - Recall@10:    0.5000  (2 hits / 4 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Data Engineer and Application Developer" (ID: 93)
+    - "Data Engineer and Application Developer" (ID: 101)
     - "Full Stack Developer" (ID: 15)
+----------------------------------------
+Student: Livia Burlacu (ID: 21)
+  - F1-Score:    0.2857
+  - Precision@10: 0.6000
+  - Recall@10:    0.1875  (6 hits / 32 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 6
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Viviana Damian (ID: 31)
+  - F1-Score:    0.2857
+  - Precision@10: 0.6000
+  - Recall@10:    0.1875  (6 hits / 32 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 6
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Horatiu Galan (ID: 107)
+  - F1-Score:    0.2857
+  - Precision@10: 0.6000
+  - Recall@10:    0.1875  (6 hits / 32 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 6
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Claudia Hutu (ID: 25)
+  - F1-Score:    0.2791
+  - Precision@10: 0.6000
+  - Recall@10:    0.1818  (6 hits / 33 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 6
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Delia Gavan (ID: 37)
+  - F1-Score:    0.2759
+  - Precision@10: 0.4000
+  - Recall@10:    0.2105  (4 hits / 19 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Front End Engineer - UI / UX" (ID: 148)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+----------------------------------------
+Student: Laura Mihai (ID: 63)
+  - F1-Score:    0.2759
+  - Precision@10: 0.4000
+  - Recall@10:    0.2105  (4 hits / 19 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Front End Engineer - UI / UX" (ID: 148)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+----------------------------------------
+Student: Valentina Guran (ID: 83)
+  - F1-Score:    0.2759
+  - Precision@10: 0.4000
+  - Recall@10:    0.2105  (4 hits / 19 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Front End Engineer - UI / UX" (ID: 148)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
 ----------------------------------------
 Student: Vlad Constantin (ID: 3)
   - F1-Score:    0.2727
   - Precision@10: 0.3000
   - Recall@10:    0.2500  (3 hits / 12 total relevant jobs)
   - Relevant Jobs Found in Top 10: 3
-    - "AI Full Stack Developer" (ID: 191)
     - "Full Stack Developer" (ID: 15)
     - "Intermediate Software Developer" (ID: 11)
+    - "Junior Software Engineer" (ID: 54)
 ----------------------------------------
-Student: Victor Cojanu (ID: 49)
-  - F1-Score:    0.2727
-  - Precision@10: 0.3000
-  - Recall@10:    0.2500  (3 hits / 12 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "AI Software Developer" (ID: 176)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Mihai Breban (ID: 59)
-  - F1-Score:    0.2727
-  - Precision@10: 0.3000
-  - Recall@10:    0.2500  (3 hits / 12 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "AI Software Developer" (ID: 176)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Nora Blaga (ID: 0)
+Student: Sandra Ghita (ID: 23)
   - F1-Score:    0.2667
   - Precision@10: 0.2000
   - Recall@10:    0.4000  (2 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "AI Engineer" (ID: 104)
+    - "AI Engineer" (ID: 123)
     - "AI Fullstack Software Engineer-Intern" (ID: 76)
 ----------------------------------------
-Student: Nicolae Iordache (ID: 61)
+Student: Simona Banceanu (ID: 48)
   - F1-Score:    0.2667
   - Precision@10: 0.2000
   - Recall@10:    0.4000  (2 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "AI Engineer" (ID: 104)
-    - "Junior AI Developer" (ID: 190)
+    - "AI Engineer" (ID: 123)
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
 ----------------------------------------
-Student: Valentin Deleanu (ID: 52)
-  - F1-Score:    0.2632
-  - Precision@10: 0.5000
-  - Recall@10:    0.1786  (5 hits / 28 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "AI Software Developer" (ID: 176)
+Student: Ruxandra Balint (ID: 70)
+  - F1-Score:    0.2609
+  - Precision@10: 0.9000
+  - Recall@10:    0.1525  (9 hits / 59 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 9
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
     - "Intermediate Software Developer" (ID: 11)
-    - "Junior Developer" (ID: 183)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
     - "Junior Python Engineer" (ID: 39)
 ----------------------------------------
-Student: Paul Banica (ID: 47)
+Student: Eugen Ciorba (ID: 80)
   - F1-Score:    0.2609
   - Precision@10: 0.3000
   - Recall@10:    0.2308  (3 hits / 13 total relevant jobs)
   - Relevant Jobs Found in Top 10: 3
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Junior Python Engineer" (ID: 39)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: Delia Iordache (ID: 50)
-  - F1-Score:    0.2500
-  - Precision@10: 0.3000
-  - Recall@10:    0.2143  (3 hits / 14 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "Intermediate Software Developer" (ID: 11)
-    - "Junior Python Engineer" (ID: 39)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: Robert Dumitru (ID: 67)
-  - F1-Score:    0.2500
-  - Precision@10: 0.3000
-  - Recall@10:    0.2143  (3 hits / 14 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Junior Python Engineer" (ID: 39)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: Adrian Maxim (ID: 99)
-  - F1-Score:    0.2500
-  - Precision@10: 0.3000
-  - Recall@10:    0.2143  (3 hits / 14 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "Embedded Software Engineer" (ID: 75)
-    - "Intermediate Software Developer" (ID: 11)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Marian Moraru (ID: 46)
-  - F1-Score:    0.2500
-  - Precision@10: 0.2000
-  - Recall@10:    0.3333  (2 hits / 6 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Full Stack Developer" (ID: 1)
+    - "Data Engineer and Application Developer" (ID: 101)
     - "Full Stack Developer" (ID: 15)
-----------------------------------------
-Student: Alexandru Luca (ID: 91)
-  - F1-Score:    0.2500
-  - Precision@10: 0.2000
-  - Recall@10:    0.3333  (2 hits / 6 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Data Engineer and Application Developer" (ID: 93)
-----------------------------------------
-Student: Bogdan Mihai (ID: 33)
-  - F1-Score:    0.2400
-  - Precision@10: 0.3000
-  - Recall@10:    0.2000  (3 hits / 15 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Junior Python Engineer" (ID: 39)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: Toma Dascalu (ID: 31)
-  - F1-Score:    0.2353
-  - Precision@10: 0.2000
-  - Recall@10:    0.2857  (2 hits / 7 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Ioana Gafton (ID: 81)
-  - F1-Score:    0.2353
-  - Precision@10: 0.2000
-  - Recall@10:    0.2857  (2 hits / 7 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
-    - "Data Engineer and Application Developer" (ID: 93)
-----------------------------------------
-Student: Eduard Draghici (ID: 35)
-  - F1-Score:    0.2326
-  - Precision@10: 0.5000
-  - Recall@10:    0.1515  (5 hits / 33 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "Intermediate Software Developer" (ID: 11)
-    - "Junior Developer" (ID: 183)
-----------------------------------------
-Student: Ana Guran (ID: 79)
-  - F1-Score:    0.2326
-  - Precision@10: 0.5000
-  - Recall@10:    0.1515  (5 hits / 33 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "Intermediate Software Developer" (ID: 11)
-    - "Junior Developer" (ID: 183)
-----------------------------------------
-Student: Ruxandra Ganea (ID: 109)
-  - F1-Score:    0.2326
-  - Precision@10: 0.5000
-  - Recall@10:    0.1515  (5 hits / 33 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "Intermediate Software Developer" (ID: 11)
-    - "Junior Developer" (ID: 183)
-----------------------------------------
-Student: Valentin Moldovan (ID: 107)
-  - F1-Score:    0.2308
-  - Precision@10: 0.3000
-  - Recall@10:    0.1875  (3 hits / 16 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 3
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Junior Python Engineer" (ID: 39)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: Marina Farcas (ID: 13)
-  - F1-Score:    0.2264
-  - Precision@10: 0.6000
-  - Recall@10:    0.1395  (6 hits / 43 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 6
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Full Stack Developer" (ID: 15)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-    - "Mission Software Engineer, Public Sector" (ID: 184)
-----------------------------------------
-Student: Andrei Mihalache (ID: 7)
-  - F1-Score:    0.2222
-  - Precision@10: 0.2000
-  - Recall@10:    0.2500  (2 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 1)
-----------------------------------------
-Student: Lucian Botea (ID: 9)
-  - F1-Score:    0.2222
-  - Precision@10: 0.2000
-  - Recall@10:    0.2500  (2 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Embedded Software Engineer" (ID: 75)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: Octavian Aldea (ID: 23)
-  - F1-Score:    0.2222
-  - Precision@10: 0.2000
-  - Recall@10:    0.2500  (2 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Software Engineer" (ID: 84)
-----------------------------------------
-Student: David Banu (ID: 29)
-  - F1-Score:    0.2222
-  - Precision@10: 0.2000
-  - Recall@10:    0.2500  (2 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
     - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-    - "Software Engineer" (ID: 84)
 ----------------------------------------
-Student: Denisa Draghici (ID: 60)
-  - F1-Score:    0.2192
-  - Precision@10: 0.8000
-  - Recall@10:    0.1270  (8 hits / 63 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 8
-    - "AI Full Stack Developer" (ID: 191)
-    - "Data Engineer and Application Developer" (ID: 93)
+Student: Gina Iftene (ID: 110)
+  - F1-Score:    0.2609
+  - Precision@10: 0.3000
+  - Recall@10:    0.2308  (3 hits / 13 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 3
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
+----------------------------------------
+Student: Valentin Deleanu (ID: 56)
+  - F1-Score:    0.2564
+  - Precision@10: 0.5000
+  - Recall@10:    0.1724  (5 hits / 29 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 5
+    - "Full Stack Developer" (ID: 1)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Sonia Blaga (ID: 97)
+  - F1-Score:    0.2564
+  - Precision@10: 0.5000
+  - Recall@10:    0.1724  (5 hits / 29 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 5
+    - "Full Stack Developer" (ID: 1)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Daniel Mocanu (ID: 87)
+  - F1-Score:    0.2500
+  - Precision@10: 0.9000
+  - Recall@10:    0.1452  (9 hits / 62 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 9
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Full Stack Developer" (ID: 1)
     - "Full Stack Developer" (ID: 15)
     - "Intermediate Software Developer" (ID: 11)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Bogdan Ivanescu (ID: 49)
+  - F1-Score:    0.2424
+  - Precision@10: 0.4000
+  - Recall@10:    0.1739  (4 hits / 23 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 4
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
     - "Junior Python Engineer" (ID: 39)
 ----------------------------------------
-Student: Octavian Ciorba (ID: 8)
+Student: Ioana Gafton (ID: 86)
+  - F1-Score:    0.2353
+  - Precision@10: 0.2000
+  - Recall@10:    0.2857  (2 hits / 7 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 2
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "Entry Level Backend Developer" (ID: 196)
+----------------------------------------
+Student: Andrei Ionescu (ID: 115)
+  - F1-Score:    0.2353
+  - Precision@10: 0.2000
+  - Recall@10:    0.2857  (2 hits / 7 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 2
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "Entry Level Backend Developer" (ID: 196)
+----------------------------------------
+Student: Marian Galan (ID: 19)
+  - F1-Score:    0.2308
+  - Precision@10: 0.9000
+  - Recall@10:    0.1324  (9 hits / 68 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 9
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Denisa Draghici (ID: 65)
+  - F1-Score:    0.2308
+  - Precision@10: 0.9000
+  - Recall@10:    0.1324  (9 hits / 68 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 9
+    - "Data Engineer and Application Developer" (ID: 101)
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Intermediate Software Developer" (ID: 11)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Stefan Cojanu (ID: 29)
+  - F1-Score:    0.2258
+  - Precision@10: 0.7000
+  - Recall@10:    0.1346  (7 hits / 52 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 7
+    - "Full Stack Developer" (ID: 1)
+    - "Full Stack Developer" (ID: 15)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Junior Python Engineer" (ID: 39)
+    - "Software Developer, Associate" (ID: 14)
+----------------------------------------
+Student: Nicolae Macovei (ID: 58)
+  - F1-Score:    0.2222
+  - Precision@10: 0.2000
+  - Recall@10:    0.2500  (2 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 2
+    - "AI Engineer" (ID: 123)
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+----------------------------------------
+Student: Calin Blaga (ID: 88)
+  - F1-Score:    0.2222
+  - Precision@10: 0.2000
+  - Recall@10:    0.2500  (2 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 2
+    - "Embedded Software Engineer" (ID: 75)
+    - "Software Engineer" (ID: 86)
+----------------------------------------
+Student: Gabriel Ionescu (ID: 89)
+  - F1-Score:    0.2222
+  - Precision@10: 0.2000
+  - Recall@10:    0.2500  (2 hits / 8 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 2
+    - "AI Engineer" (ID: 123)
+    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+----------------------------------------
+Student: Octavian Ciorba (ID: 11)
   - F1-Score:    0.2162
   - Precision@10: 0.4000
   - Recall@10:    0.1481  (4 hits / 27 total relevant jobs)
   - Relevant Jobs Found in Top 10: 4
     - "Full Stack Developer" (ID: 1)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
     - "Junior Python Engineer" (ID: 39)
 ----------------------------------------
-Student: Marian Beldean (ID: 48)
+Student: Lucian Botea (ID: 12)
   - F1-Score:    0.2105
   - Precision@10: 0.2000
   - Recall@10:    0.2222  (2 hits / 9 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "AI Full Stack Developer" (ID: 191)
-    - "Junior Developer" (ID: 183)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Victor Iancu (ID: 88)
+Student: David Banu (ID: 32)
   - F1-Score:    0.2105
   - Precision@10: 0.2000
   - Recall@10:    0.2222  (2 hits / 9 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "AI Full Stack Developer" (ID: 191)
-    - "Junior Developer" (ID: 183)
+    - "Embedded Software Engineer" (ID: 75)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Sonia Blaga (ID: 92)
-  - F1-Score:    0.2105
-  - Precision@10: 0.4000
-  - Recall@10:    0.1429  (4 hits / 28 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 4
-    - "Full Stack Developer" (ID: 1)
-    - "Intermediate Software Developer" (ID: 11)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Stefan Cojanu (ID: 26)
-  - F1-Score:    0.2069
-  - Precision@10: 0.6000
-  - Recall@10:    0.1250  (6 hits / 48 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 6
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-    - "Junior Software Developer" (ID: 219)
-----------------------------------------
-Student: Daniel Mocanu (ID: 82)
-  - F1-Score:    0.2029
-  - Precision@10: 0.7000
-  - Recall@10:    0.1186  (7 hits / 59 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 7
-    - "AI Full Stack Developer" (ID: 191)
+Student: Mircea Giurca (ID: 95)
+  - F1-Score:    0.1928
+  - Precision@10: 0.8000
+  - Recall@10:    0.1096  (8 hits / 73 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 8
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Full Stack Developer" (ID: 1)
     - "Full Stack Developer" (ID: 15)
     - "Intermediate Software Developer" (ID: 11)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Marian Galan (ID: 16)
-  - F1-Score:    0.1918
-  - Precision@10: 0.7000
-  - Recall@10:    0.1111  (7 hits / 63 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 7
-    - "AI Software Developer" (ID: 176)
-    - "Data Engineer and Application Developer" (ID: 93)
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
+    - "Junior Developer" (ID: 118)
+    - "Junior Developer" (ID: 215)
+    - "Junior Full Stack Developer" (ID: 0)
+    - "Software Developer, Associate" (ID: 14)
 ----------------------------------------
 Student: Mihaela Florescu (ID: 6)
   - F1-Score:    0.1818
   - Precision@10: 0.1000
   - Recall@10:    1.0000  (1 hits / 1 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "AI Engineer" (ID: 104)
+    - "AI Engineer" (ID: 123)
 ----------------------------------------
-Student: Alexandru Ciobanu (ID: 134)
+Student: Raluca Toma (ID: 130)
   - F1-Score:    0.1818
   - Precision@10: 0.1000
   - Recall@10:    1.0000  (1 hits / 1 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
+    - "Entry Level Backend Developer" (ID: 196)
 ----------------------------------------
-Student: Liviu Grigoriu (ID: 69)
-  - F1-Score:    0.1818
-  - Precision@10: 0.2000
-  - Recall@10:    0.1667  (2 hits / 12 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Junior Developer" (ID: 183)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Laura Cocora (ID: 77)
-  - F1-Score:    0.1818
-  - Precision@10: 0.2000
-  - Recall@10:    0.1667  (2 hits / 12 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Junior Python Engineer" (ID: 39)
-----------------------------------------
-Student: Vlad Georgescu (ID: 118)
+Student: Sebastian Luca (ID: 149)
   - F1-Score:    0.1667
   - Precision@10: 0.1000
   - Recall@10:    0.5000  (1 hits / 2 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
+    - "Junior Software Engineer" (ID: 54)
 ----------------------------------------
-Student: Dragos Cojocaru (ID: 128)
+Student: Dan Giurca (ID: 39)
   - F1-Score:    0.1667
-  - Precision@10: 0.1000
-  - Recall@10:    0.5000  (1 hits / 2 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-----------------------------------------
-Student: Sofia Cretu (ID: 70)
-  - F1-Score:    0.1538
   - Precision@10: 0.2000
-  - Recall@10:    0.1250  (2 hits / 16 total relevant jobs)
+  - Recall@10:    0.1429  (2 hits / 14 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
     - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-    - "Full Stack Developer" (ID: 15)
+    - "Software Engineer" (ID: 86)
 ----------------------------------------
-Student: Sofia Ivan (ID: 19)
+Student: Simona Chirila (ID: 136)
   - F1-Score:    0.1538
   - Precision@10: 0.1000
   - Recall@10:    0.3333  (1 hits / 3 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
+    - "Entry Level Backend Developer" (ID: 196)
 ----------------------------------------
-Student: Paul Ionescu (ID: 37)
-  - F1-Score:    0.1538
-  - Precision@10: 0.1000
-  - Recall@10:    0.3333  (1 hits / 3 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "Entry Level Backend Developer" (ID: 164)
-----------------------------------------
-Student: Razvan Popa (ID: 41)
-  - F1-Score:    0.1538
-  - Precision@10: 0.1000
-  - Recall@10:    0.3333  (1 hits / 3 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
-----------------------------------------
-Student: David Ionescu (ID: 103)
-  - F1-Score:    0.1538
-  - Precision@10: 0.1000
-  - Recall@10:    0.3333  (1 hits / 3 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "Junior Software Engineer (AI Infrastructure)" (ID: 56)
-----------------------------------------
-Student: Ileana Tomescu (ID: 135)
+Student: Ileana Tomescu (ID: 140)
   - F1-Score:    0.1538
   - Precision@10: 0.1000
   - Recall@10:    0.3333  (1 hits / 3 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
     - "Full Stack Developer" (ID: 1)
 ----------------------------------------
-Student: Delia Gavan (ID: 34)
+Student: Sofia Cretu (ID: 75)
   - F1-Score:    0.1481
   - Precision@10: 0.2000
   - Recall@10:    0.1176  (2 hits / 17 total relevant jobs)
   - Relevant Jobs Found in Top 10: 2
-    - "Junior Backend JavaScript Developer" (ID: 48)
-    - "Junior Developer" (ID: 183)
-----------------------------------------
-Student: Laura Mihai (ID: 58)
-  - F1-Score:    0.1481
-  - Precision@10: 0.2000
-  - Recall@10:    0.1176  (2 hits / 17 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
     - "Full Stack Developer" (ID: 15)
-    - "Junior Developer" (ID: 183)
 ----------------------------------------
-Student: Valentina Guran (ID: 78)
-  - F1-Score:    0.1481
-  - Precision@10: 0.2000
-  - Recall@10:    0.1176  (2 hits / 17 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 2
-    - "Full Stack Developer" (ID: 15)
-    - "Junior Developer" (ID: 183)
-----------------------------------------
-Student: Tatiana Bercea (ID: 10)
+Student: Iulian Lazar (ID: 57)
   - F1-Score:    0.1429
   - Precision@10: 0.1000
   - Recall@10:    0.2500  (1 hits / 4 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "Junior AI Developer" (ID: 190)
+    - "Intermediate Software Developer" (ID: 11)
 ----------------------------------------
-Student: Sandra Ghita (ID: 20)
+Student: Marian Avram (ID: 71)
   - F1-Score:    0.1429
   - Precision@10: 0.1000
   - Recall@10:    0.2500  (1 hits / 4 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 1
+    - "Full Stack Developer" (ID: 1)
+----------------------------------------
+Student: Raluca Oprea (ID: 174)
+  - F1-Score:    0.1429
+  - Precision@10: 0.1000
+  - Recall@10:    0.2500  (1 hits / 4 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 1
+    - "Junior Python Engineer" (ID: 39)
+----------------------------------------
+Student: Nora Blaga (ID: 0)
+  - F1-Score:    0.1333
+  - Precision@10: 0.1000
+  - Recall@10:    0.2000  (1 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
     - "AI Fullstack Software Engineer-Intern" (ID: 76)
 ----------------------------------------
-Student: Iulian Lazar (ID: 53)
-  - F1-Score:    0.1429
-  - Precision@10: 0.1000
-  - Recall@10:    0.2500  (1 hits / 4 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "Intermediate Software Developer" (ID: 11)
-----------------------------------------
-Student: Marian Avram (ID: 66)
-  - F1-Score:    0.1429
-  - Precision@10: 0.1000
-  - Recall@10:    0.2500  (1 hits / 4 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "Full Stack Developer" (ID: 1)
-----------------------------------------
-Student: Lavinia Banu (ID: 12)
+Student: Lavinia Banu (ID: 15)
   - F1-Score:    0.1333
   - Precision@10: 0.1000
   - Recall@10:    0.2000  (1 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
     - "Full Stack Developer" (ID: 1)
 ----------------------------------------
-Student: Gabriel Chirita (ID: 27)
-  - F1-Score:    0.1333
-  - Precision@10: 0.1000
-  - Recall@10:    0.2000  (1 hits / 5 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "AI Engineer" (ID: 104)
-----------------------------------------
-Student: Victor Beldean (ID: 30)
-  - F1-Score:    0.1333
-  - Precision@10: 0.1000
-  - Recall@10:    0.2000  (1 hits / 5 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 1
-    - "AI Engineer" (ID: 104)
-----------------------------------------
-Student: Cristi Iftene (ID: 56)
+Student: Cristi Iftene (ID: 61)
   - F1-Score:    0.1333
   - Precision@10: 0.1000
   - Recall@10:    0.2000  (1 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
     - "Full Stack Developer" (ID: 1)
 ----------------------------------------
-Student: Gina Moldovan (ID: 101)
+Student: Nicolae Iordache (ID: 66)
   - F1-Score:    0.1333
   - Precision@10: 0.1000
   - Recall@10:    0.2000  (1 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "AI Engineer" (ID: 104)
+    - "AI Engineer" (ID: 123)
 ----------------------------------------
-Student: Petre Iordache (ID: 104)
+Student: Gina Moldovan (ID: 106)
   - F1-Score:    0.1333
   - Precision@10: 0.1000
   - Recall@10:    0.2000  (1 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "AI Engineer" (ID: 104)
+    - "AI Engineer" (ID: 123)
 ----------------------------------------
-Student: Mircea Giurca (ID: 90)
-  - F1-Score:    0.1299
-  - Precision@10: 0.5000
-  - Recall@10:    0.0746  (5 hits / 67 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 5
-    - "Full Stack Developer" (ID: 1)
-    - "Full Stack Developer" (ID: 15)
-    - "Intermediate Software Developer" (ID: 11)
-    - "JR Level Software Engineer, Full Stack and Generative AI" (ID: 47)
-    - "Junior Developer" (ID: 183)
+Student: Victor Beldean (ID: 33)
+  - F1-Score:    0.1250
+  - Precision@10: 0.1000
+  - Recall@10:    0.1667  (1 hits / 6 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 1
+    - "AI Engineer" (ID: 123)
 ----------------------------------------
-Student: Andrei Ionescu (ID: 110)
+Student: Paul Ionescu (ID: 40)
+  - F1-Score:    0.1250
+  - Precision@10: 0.1000
+  - Recall@10:    0.1667  (1 hits / 6 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 1
+    - "Entry Level Backend Developer" (ID: 196)
+----------------------------------------
+Student: Petre Iordache (ID: 109)
+  - F1-Score:    0.1250
+  - Precision@10: 0.1000
+  - Recall@10:    0.1667  (1 hits / 6 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 1
+    - "AI Engineer" (ID: 123)
+----------------------------------------
+Student: Viorica Codreanu (ID: 99)
   - F1-Score:    0.1176
   - Precision@10: 0.1000
   - Recall@10:    0.1429  (1 hits / 7 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "AI Fullstack Software Engineer-Intern" (ID: 76)
+    - "AI Engineer" (ID: 123)
 ----------------------------------------
-Student: Adriana Dima (ID: 80)
-  - F1-Score:    0.0870
+Student: Adriana Dima (ID: 85)
+  - F1-Score:    0.0833
   - Precision@10: 0.1000
-  - Recall@10:    0.0769  (1 hits / 13 total relevant jobs)
+  - Recall@10:    0.0714  (1 hits / 14 total relevant jobs)
   - Relevant Jobs Found in Top 10: 1
-    - "Software Engineer" (ID: 84)
+    - "Front-End WebApp Software Developer (Junior)" (ID: 36)
 ----------------------------------------
 Student: Costica Predoiu (ID: 1)
   - F1-Score:    0.0000
@@ -908,378 +1007,721 @@ Student: Raluca Dumitrescu (ID: 4)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Aurel Apostol (ID: 14)
+Student: Adina Preda (ID: 8)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Nicolae Vacaru (ID: 9)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Daniel Chirita (ID: 15)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 8 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Nadia Cocora (ID: 32)
+Student: Mariana Lungu (ID: 10)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Dan Giurca (ID: 36)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 13 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Natalia Dima (ID: 38)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Cristian Georgescu (ID: 39)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Ioana Barbu (ID: 40)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Diana Stoica (ID: 42)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Magda Burcea (ID: 43)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Nora Bucur (ID: 57)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Sabina Grecu (ID: 62)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Lucian Luca (ID: 63)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Georgiana Dragomir (ID: 72)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Olivia Fodor (ID: 73)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Calin Blaga (ID: 83)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 7 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Cosmin Dragota (ID: 87)
+Student: Tatiana Bercea (ID: 13)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 4 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Viorica Codreanu (ID: 94)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 6 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Paul Fechete (ID: 97)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Ion Bratu (ID: 106)
+Student: Aurel Apostol (ID: 17)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: George Ghita (ID: 108)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Maria Popescu (ID: 111)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Radu Constantin (ID: 112)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Elena Dumitrescu (ID: 113)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Mihai Stanescu (ID: 114)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Ioana Alexandrescu (ID: 115)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Cristina Popa (ID: 117)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Andreea Florescu (ID: 119)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Ciprian Rusu (ID: 120)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Gabriela Neagu (ID: 121)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Lucian Barbu (ID: 122)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Teodora Vasile (ID: 123)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Silviu Moldovan (ID: 124)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Raluca Toma (ID: 125)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Florin Dinu (ID: 126)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Nicoleta Badea (ID: 127)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Oana Serban (ID: 129)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Marius Enache (ID: 130)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Simona Chirila (ID: 131)
+Student: Sofia Ivan (ID: 22)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Petru Anca (ID: 132)
+Student: Gabriel Chirita (ID: 30)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
+  - Recall@10:    0.0000  (0 hits / 5 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Larisa Preda (ID: 133)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Claudiu Apostol (ID: 136)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Veronica Stoica (ID: 137)
+Student: Nadia Cocora (ID: 35)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Sorin Manea (ID: 138)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Mihaela Ionita (ID: 139)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Tudor Nistor (ID: 140)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Alina Petrescu (ID: 141)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Horia Lazarescu (ID: 142)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Diana Oprea (ID: 143)
-  - F1-Score:    0.0000
-  - Precision@10: 0.0000
-  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
-  - Relevant Jobs Found in Top 10: 0
-    - (None)
-----------------------------------------
-Student: Sebastian Luca (ID: 144)
+Student: Natalia Dima (ID: 41)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Corina Mihalcea (ID: 145)
+Student: Daniel Soare (ID: 42)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Razvan Dobre (ID: 146)
+Student: Cristian Georgescu (ID: 43)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Camelia Voicu (ID: 147)
+Student: Ioana Barbu (ID: 44)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Diana Stoica (ID: 46)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Magda Burcea (ID: 47)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Daniela Trifan (ID: 59)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Nora Bucur (ID: 62)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Sabina Grecu (ID: 67)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Lucian Luca (ID: 68)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Georgiana Dragomir (ID: 77)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Olivia Fodor (ID: 78)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Cosmin Dragota (ID: 92)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 4 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Paul Fechete (ID: 102)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: David Ionescu (ID: 108)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 3 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Ion Bratu (ID: 111)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: George Ghita (ID: 113)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Maria Popescu (ID: 116)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Ionut Marginean (ID: 148)
+Student: Radu Constantin (ID: 117)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
   - Relevant Jobs Found in Top 10: 0
     - (None)
 ----------------------------------------
-Student: Patricia Gherman (ID: 149)
+Student: Elena Dumitrescu (ID: 118)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Mihai Stanescu (ID: 119)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Ioana Alexandrescu (ID: 120)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Cristina Popa (ID: 122)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Vlad Georgescu (ID: 123)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Andreea Florescu (ID: 124)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Ciprian Rusu (ID: 125)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Gabriela Neagu (ID: 126)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Lucian Barbu (ID: 127)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Teodora Vasile (ID: 128)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Silviu Moldovan (ID: 129)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Florin Dinu (ID: 131)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Nicoleta Badea (ID: 132)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Dragos Cojocaru (ID: 133)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 2 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Oana Serban (ID: 134)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Marius Enache (ID: 135)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Petru Anca (ID: 137)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Larisa Preda (ID: 138)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Alexandru Ciobanu (ID: 139)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Claudiu Apostol (ID: 141)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Veronica Stoica (ID: 142)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Sorin Manea (ID: 143)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Mihaela Ionita (ID: 144)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Tudor Nistor (ID: 145)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Alina Petrescu (ID: 146)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Horia Lazarescu (ID: 147)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Diana Oprea (ID: 148)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Corina Mihalcea (ID: 150)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Razvan Dobre (ID: 151)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Camelia Voicu (ID: 152)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Ionut Marginean (ID: 153)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Patricia Gherman (ID: 154)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Andrei Vasile (ID: 155)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Daniela Calin (ID: 156)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Lucian Nita (ID: 157)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Mariana Vacaru (ID: 158)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Olga Birsan (ID: 159)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Zoe Rotaru (ID: 160)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Razvan Dumitrescu (ID: 161)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Roxana Sandu (ID: 162)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Adriana Cojocaru (ID: 163)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Daniela Crisan (ID: 164)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Dan Ilie (ID: 165)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Catalin Constantin (ID: 166)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Simona Nita (ID: 167)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Florentin Stan (ID: 168)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Luiza Petrescu (ID: 169)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Lorena Pasca (ID: 170)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Cosmina Badea (ID: 171)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Anca Lazar (ID: 172)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Iulian Marginean (ID: 173)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Cristina Pavel (ID: 175)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Cristian Olaru (ID: 176)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 1 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Cristian Anca (ID: 177)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Gabriela Manea (ID: 178)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Lidia Anca (ID: 179)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Bianca Rusu (ID: 180)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Florin Hagiu (ID: 181)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Iulia Soare (ID: 182)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Florin Stoica (ID: 183)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Raluca Nita (ID: 184)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Bogdan Nistor (ID: 185)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Patricia Carstea (ID: 186)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Radu Tomas (ID: 187)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Sebastian Tabarcea (ID: 188)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Mihai Buzatu (ID: 189)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Zoe Dobre (ID: 190)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Ruxandra Vasile (ID: 191)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Bogdan Ilie (ID: 192)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Raluca Stancu (ID: 193)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Valentina Soare (ID: 194)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Lidia Preda (ID: 195)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Stela Radu (ID: 196)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Emil Iosif (ID: 197)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Alina Cretu (ID: 198)
+  - F1-Score:    0.0000
+  - Precision@10: 0.0000
+  - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
+  - Relevant Jobs Found in Top 10: 0
+    - (None)
+----------------------------------------
+Student: Teodora Dragu (ID: 199)
   - F1-Score:    0.0000
   - Precision@10: 0.0000
   - Recall@10:    0.0000  (0 hits / 0 total relevant jobs)
@@ -1290,6 +1732,24 @@ Student: Patricia Gherman (ID: 149)
 ================================================================================
 Overall Average Metrics
 ================================================================================
-  - Average Precision@10: 0.2167
-  - Average Recall@10:    0.1756
+
+--- Overall (all 200 students) ---
+  - Average F1-Score:      0.1498
+  - Average Precision@10:   0.2090
+  - Average Recall@10:      0.1537
+
+--- For 94 students with hits (F1 > 0) ---
+  - Average F1-Score:      0.3187
+  - Average Precision@10:   0.4447
+  - Average Recall@10:      0.3270
+
+--- For Top 50 students with hits (or fewer if less than 50 total) ---
+  - Average F1-Score:      0.4266
+  - Average Precision@10:   0.5840
+  - Average Recall@10:      0.3934
+
+--- For Top 10 students with hits (or fewer if less than 10 total) ---
+  - Average F1-Score:      0.6384
+  - Average Precision@10:   0.7700
+  - Average Recall@10:      0.5511
 ================================================================================

@@ -57,45 +57,46 @@ class TrainingConfig:
     val_ratio:     float = 0.15
     test_ratio:    float = 0.15
     batch_size:    int   = 512
-    num_neighbors: List[int] = field(default_factory=lambda: [8, 5])
+    # num_neighbors: List[int] = field(default_factory=lambda: [8, 5])
+    num_hard_neg_samples: int = 5 # Number of candidates for hard negative mining
 
     # ── UPDATED: Asymmetric Neighborhood Sampling ──
-    # num_neighbors: Union[List[int], Dict[Tuple[str, str, str], List[int]]] = field(
-    #     default_factory=lambda: {
-    #     # 1. MEGA-HUBS (Power-law distributed)
-    #     # Throttled to prevent "Python" or "Excel" from exploding the computation graph
-    #     ("Skill", "rev_KNOWS", "Student"): [5, 3],
-    #     ("Skill", "rev_REQUIRES", "Job"): [5, 3],
-    #     ("Skill", "rev_BUILT_WITH", "Project"): [5, 3],
-    #     ("Skill", "rev_COVERS", "Course"): [5, 3],
-    #     ("Skill", "rev_CERTIFIES", "Diploma"): [5, 3],
+    num_neighbors: Union[List[int], Dict[Tuple[str, str, str], List[int]]] = field(
+        default_factory=lambda: {
+        # 1. MEGA-HUBS (Power-law distributed)
+        # Throttled to prevent "Python" or "Excel" from exploding the computation graph
+        ("Skill", "rev_KNOWS", "Student"): [5, 3],
+        ("Skill", "rev_REQUIRES", "Job"): [5, 3],
+        ("Skill", "rev_BUILT_WITH", "Project"): [5, 3],
+        ("Skill", "rev_COVERS", "Course"): [5, 3],
+        ("Skill", "rev_CERTIFIES", "Diploma"): [5, 3],
 
-    #     # 2. DENSE FORWARD EDGES
-    #     # Jobs require many skills (avg ~22). We want to capture a good chunk of them.
-    #     ("Job", "REQUIRES", "Skill"): [15, 10],
-    #     # Students know moderate amounts of skills (avg ~6.6)
-    #     ("Student", "KNOWS", "Skill"): [10, 5],
+        # 2. DENSE FORWARD EDGES
+        # Jobs require many skills (avg ~22). We want to capture a good chunk of them.
+        ("Job", "REQUIRES", "Skill"): [15, 10],
+        # Students know moderate amounts of skills (avg ~6.6)
+        ("Student", "KNOWS", "Skill"): [10, 5],
 
-    #     # 3. SPARSE / EXACT RELATIONS (Take all)
-    #     # These relations average 1-3 edges. We use -1 to pull ALL neighbors.
-    #     # (If your framework doesn't support -1, use [10, 10] to safely grab everything).
-    #     ("Company", "POSTS", "Job"): [20, 10],
-    #     ("Job", "rev_POSTS", "Company"): [20, 10], # A job belongs to 1 company
+        # 3. SPARSE / EXACT RELATIONS (Take all)
+        # These relations average 1-3 edges. We use -1 to pull ALL neighbors.
+        # (If your framework doesn't support -1, use [10, 10] to safely grab everything).
+        ("Company", "POSTS", "Job"): [20, 10],
+        ("Job", "rev_POSTS", "Company"): [20, 10], # A job belongs to 1 company
         
-    #     ("Student", "CREATED", "Project"): [-1, -1],
-    #     ("Project", "rev_CREATED", "Student"): [-1, -1], # A project usually has 1-2 creators
+        ("Student", "CREATED", "Project"): [-1, -1],
+        ("Project", "rev_CREATED", "Student"): [-1, -1], # A project usually has 1-2 creators
         
-    #     ("Student", "COMPLETED", "Course"): [-1, -1],
-    #     ("Course", "rev_COMPLETED", "Student"): [-1, -1],
+        ("Student", "COMPLETED", "Course"): [-1, -1],
+        ("Course", "rev_COMPLETED", "Student"): [-1, -1],
         
-    #     ("Student", "EARNED", "Diploma"): [-1, -1],
-    #     ("Diploma", "rev_EARNED", "Student"): [-1, -1],
+        ("Student", "EARNED", "Diploma"): [-1, -1],
+        ("Diploma", "rev_EARNED", "Student"): [-1, -1],
         
-    #     ("Project", "BUILT_WITH", "Skill"): [5, 5], # Avg ~3.6
-    #     ("Course", "COVERS", "Skill"): [5, 5],      # Avg ~2.1
-    #     ("Diploma", "CERTIFIES", "Skill"): [5, 5],  # Avg ~2.0
-    # }
-    # )
+        ("Project", "BUILT_WITH", "Skill"): [5, 5], # Avg ~3.6
+        ("Course", "COVERS", "Skill"): [5, 5],      # Avg ~2.1
+        ("Diploma", "CERTIFIES", "Skill"): [5, 5],  # Avg ~2.0
+    }
+    )
 
 
 

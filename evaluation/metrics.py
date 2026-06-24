@@ -173,11 +173,25 @@ def main():
     # Sort results by F1, then Precision, then Recall in descending order
     student_results.sort(key=lambda x: (x['f1_score'], x['precision'], x['recall']), reverse=True)
 
-    # Calculate overall averages
-    all_precisions = [res['precision'] for res in student_results]
-    all_recalls = [res['recall'] for res in student_results]
-    avg_precision = np.mean(all_precisions) if all_precisions else 0.0
-    avg_recall = np.mean(all_recalls) if all_recalls else 0.0
+    # --- Calculate Averages ---
+    def calculate_avg_metrics(results_list):
+        if not results_list:
+            return 0.0, 0.0, 0.0
+        avg_f1 = np.mean([res['f1_score'] for res in results_list])
+        avg_precision = np.mean([res['precision'] for res in results_list])
+        avg_recall = np.mean([res['recall'] for res in results_list])
+        return avg_f1, avg_precision, avg_recall
+
+    # 1. Overall average (all students)
+    avg_f1_all, avg_precision_all, avg_recall_all = calculate_avg_metrics(student_results)
+
+    # 2. Averages for students with non-zero F1 score
+    non_zero_results = [res for res in student_results if res['f1_score'] > 0]
+    avg_f1_non_zero, avg_precision_non_zero, avg_recall_non_zero = calculate_avg_metrics(non_zero_results)
+
+    # 3. Averages for top N students with non-zero F1
+    avg_f1_top10, avg_precision_top10, avg_recall_top10 = calculate_avg_metrics(non_zero_results[:10])
+    avg_f1_top50, avg_precision_top50, avg_recall_top50 = calculate_avg_metrics(non_zero_results[:50])
 
     # Write report to file
     with open(EVALUATION_REPORT_PATH, "w", encoding="utf-8") as f:
@@ -203,8 +217,34 @@ def main():
         f.write("\n" + "="*80 + "\n")
         f.write("Overall Average Metrics\n")
         f.write("="*80 + "\n")
-        f.write(f"  - Average Precision@{K}: {avg_precision:.4f}\n")
-        f.write(f"  - Average Recall@{K}:    {avg_recall:.4f}\n")
+
+        # Overall (all students)
+        f.write(f"\n--- Overall (all {len(student_results)} students) ---\n")
+        f.write(f"  - Average F1-Score:      {avg_f1_all:.4f}\n")
+        f.write(f"  - Average Precision@{K}:   {avg_precision_all:.4f}\n")
+        f.write(f"  - Average Recall@{K}:      {avg_recall_all:.4f}\n")
+
+        # All non-zero
+        if non_zero_results:
+            f.write(f"\n--- For {len(non_zero_results)} students with hits (F1 > 0) ---\n")
+            f.write(f"  - Average F1-Score:      {avg_f1_non_zero:.4f}\n")
+            f.write(f"  - Average Precision@{K}:   {avg_precision_non_zero:.4f}\n")
+            f.write(f"  - Average Recall@{K}:      {avg_recall_non_zero:.4f}\n")
+
+        # Top 50 non-zero
+        if len(non_zero_results) > 10:  # Only show if meaningful
+            f.write(f"\n--- For Top 50 students with hits (or fewer if less than 50 total) ---\n")
+            f.write(f"  - Average F1-Score:      {avg_f1_top50:.4f}\n")
+            f.write(f"  - Average Precision@{K}:   {avg_precision_top50:.4f}\n")
+            f.write(f"  - Average Recall@{K}:      {avg_recall_top50:.4f}\n")
+
+        # Top 10 non-zero
+        if non_zero_results:
+            f.write(f"\n--- For Top 10 students with hits (or fewer if less than 10 total) ---\n")
+            f.write(f"  - Average F1-Score:      {avg_f1_top10:.4f}\n")
+            f.write(f"  - Average Precision@{K}:   {avg_precision_top10:.4f}\n")
+            f.write(f"  - Average Recall@{K}:      {avg_recall_top10:.4f}\n")
+
         f.write("="*80 + "\n")
 
     print(f"\nEvaluation report saved to: {EVALUATION_REPORT_PATH}")
